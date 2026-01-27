@@ -2,4 +2,9 @@
 <resources>
     <string name="app_name">Neighbor Tool Share</string>
     <string name="home_scaffold_supporting">Empréstimo de ferramentas entre vizinhos. A base do app está pronta.</string>
+    <string name="action_retry">Tentar de novo</string>
+    <string name="state_loading">Carregando</string>
+    <string name="state_empty_title">Nada por aqui ainda</string>
+    <string name="state_empty_supporting">Volte quando houver mais dados de demonstração.</string>
+    <string name="state_error_generic">Algo deu errado. Tente de novo.</string>
 </resources>
