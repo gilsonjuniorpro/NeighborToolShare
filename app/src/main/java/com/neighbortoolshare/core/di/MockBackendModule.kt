@@ -6,6 +6,8 @@ import com.neighbortoolshare.core.catalog.data.mock.MockCatalogApi
 import com.neighbortoolshare.core.catalog.domain.CatalogRepository
 import com.neighbortoolshare.core.demo.IdGenerator
 import com.neighbortoolshare.core.demo.SequentialIdGenerator
+import com.neighbortoolshare.core.demo.data.DemoScenarioRepositoryImpl
+import com.neighbortoolshare.core.demo.domain.DemoScenarioRepository
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn
@@ -26,4 +28,8 @@ abstract class MockBackendModule {
     @Binds
     @Singleton
     abstract fun bindCatalogRepository(impl: CatalogRepositoryImpl): CatalogRepository
+
+    @Binds
+    @Singleton
+    abstract fun bindDemoScenarioRepository(impl: DemoScenarioRepositoryImpl): DemoScenarioRepository
 }
