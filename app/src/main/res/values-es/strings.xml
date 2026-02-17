@@ -7,4 +7,22 @@
     <string name="state_empty_title">Nada por aquí todavía</string>
     <string name="state_empty_supporting">Vuelve cuando haya más datos de demostración.</string>
     <string name="state_error_generic">Algo salió mal. Inténtalo de nuevo.</string>
+    <string name="demo_profile_headline">Elige un perfil de demostración</string>
+    <string name="demo_profile_supporting">Cambia entre prestatario, prestamista, admin y confianza del barrio. El último perfil se guarda en este dispositivo.</string>
+    <string name="demo_profile_borrower">Prestatario</string>
+    <string name="demo_profile_lender">Prestamista</string>
+    <string name="demo_profile_admin">Admin / operaciones</string>
+    <string name="demo_profile_neighborhood">Barrio / confianza</string>
+    <string name="action_restore_demo">Restaurar datos de demostración</string>
+    <string name="action_switch_demo_profile">Cambiar perfil de demostración</string>
+    <string name="demo_restoring">Restaurando datos de demostración</string>
+    <string name="demo_restore_success">Datos de demostración restaurados</string>
+    <string name="hub_borrower_title">Experiencia del prestatario</string>
+    <string name="hub_borrower_supporting">Próximamente: descubrir herramientas cercanas, reservar un horario y completar depósito + checklists.</string>
+    <string name="hub_lender_title">Experiencia del prestamista</string>
+    <string name="hub_lender_supporting">Próximamente: publicar herramientas, gestionar disponibilidad, aceptar solicitudes y liberar depósitos.</string>
+    <string name="hub_admin_title">Admin / operaciones</string>
+    <string name="hub_admin_supporting">Próximamente: cola de disputas, revisión de evidencias y decisiones de depósito.</string>
+    <string name="hub_neighborhood_title">Barrio / confianza</string>
+    <string name="hub_neighborhood_supporting">Próximamente: estado de verificación, bandas de reputación y grupos del edificio.</string>
 </resources>

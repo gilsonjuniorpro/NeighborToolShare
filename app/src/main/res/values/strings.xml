@@ -7,4 +7,22 @@
     <string name="state_empty_title">Nothing here yet</string>
     <string name="state_empty_supporting">Check back after more demo data is available.</string>
     <string name="state_error_generic">Something went wrong. Please try again.</string>
+    <string name="demo_profile_headline">Choose a demo profile</string>
+    <string name="demo_profile_supporting">Switch between borrower, lender, admin, and neighborhood trust. The last profile is saved on this device.</string>
+    <string name="demo_profile_borrower">Borrower</string>
+    <string name="demo_profile_lender">Lender</string>
+    <string name="demo_profile_admin">Admin / operations</string>
+    <string name="demo_profile_neighborhood">Neighborhood / trust</string>
+    <string name="action_restore_demo">Restore demo data</string>
+    <string name="action_switch_demo_profile">Switch demo profile</string>
+    <string name="demo_restoring">Restoring demo data</string>
+    <string name="demo_restore_success">Demo data restored</string>
+    <string name="hub_borrower_title">Borrower experience</string>
+    <string name="hub_borrower_supporting">Coming next: discover nearby tools, reserve a slot, and complete deposit + checklist flows.</string>
+    <string name="hub_lender_title">Lender experience</string>
+    <string name="hub_lender_supporting">Coming next: publish tools, manage availability, accept requests, and release deposits.</string>
+    <string name="hub_admin_title">Admin / operations</string>
+    <string name="hub_admin_supporting">Coming next: dispute queue, evidence review, and deposit decisions.</string>
+    <string name="hub_neighborhood_title">Neighborhood / trust</string>
+    <string name="hub_neighborhood_supporting">Coming next: verification status, reputation bands, and building groups.</string>
 </resources>

@@ -1,6 +1,30 @@
 package com.neighbortoolshare.core.navigation
 
+import androidx.navigation.NavController
+import com.neighbortoolshare.core.demo.domain.DemoProfile
 import kotlinx.serialization.Serializable
 
 @Serializable
-data object HomeRoute
+data object ProfileSelectionRoute
+
+@Serializable
+data object BorrowerHubRoute
+
+@Serializable
+data object LenderHubRoute
+
+@Serializable
+data object AdminHubRoute
+
+@Serializable
+data object NeighborhoodHubRoute
+
+fun NavController.navigateToProfileHub(profile: DemoProfile) {
+    val route = when (profile) {
+        DemoProfile.BORROWER -> BorrowerHubRoute
+        DemoProfile.LENDER -> LenderHubRoute
+        DemoProfile.ADMIN -> AdminHubRoute
+        DemoProfile.NEIGHBORHOOD -> NeighborhoodHubRoute
+    }
+    navigate(route) { launchSingleTop = true }
+}

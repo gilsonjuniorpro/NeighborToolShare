@@ -7,4 +7,22 @@
     <string name="state_empty_title">Rien ici pour le moment</string>
     <string name="state_empty_supporting">Revenez quand davantage de données de démo seront disponibles.</string>
     <string name="state_error_generic">Une erreur s\'est produite. Veuillez réessayer.</string>
+    <string name="demo_profile_headline">Choisissez un profil de démonstration</string>
+    <string name="demo_profile_supporting">Passez d\'emprunteur à prêteur, admin et confiance de quartier. Le dernier profil est enregistré sur cet appareil.</string>
+    <string name="demo_profile_borrower">Emprunteur</string>
+    <string name="demo_profile_lender">Prêteur</string>
+    <string name="demo_profile_admin">Admin / opérations</string>
+    <string name="demo_profile_neighborhood">Quartier / confiance</string>
+    <string name="action_restore_demo">Restaurer les données de démo</string>
+    <string name="action_switch_demo_profile">Changer de profil de démonstration</string>
+    <string name="demo_restoring">Restauration des données de démo</string>
+    <string name="demo_restore_success">Données de démo restaurées</string>
+    <string name="hub_borrower_title">Expérience emprunteur</string>
+    <string name="hub_borrower_supporting">À venir : découvrir des outils proches, réserver un créneau et terminer dépôt + checklists.</string>
+    <string name="hub_lender_title">Expérience prêteur</string>
+    <string name="hub_lender_supporting">À venir : publier des outils, gérer la disponibilité, accepter les demandes et libérer les dépôts.</string>
+    <string name="hub_admin_title">Admin / opérations</string>
+    <string name="hub_admin_supporting">À venir : file de litiges, revue des preuves et décisions de dépôt.</string>
+    <string name="hub_neighborhood_title">Quartier / confiance</string>
+    <string name="hub_neighborhood_supporting">À venir : statut de vérification, bandes de réputation et groupes d\'immeuble.</string>
 </resources>
