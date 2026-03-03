@@ -97,8 +97,8 @@ Coming in a later slice: borrower, lender, admin, and neighborhood/trust profile
 
 | Phase | Focus | Status |
 |-------|--------|--------|
-| 0 | Foundation (scaffold, theme, nav, mock skeleton, seed, demo switcher, i18n structure) | In progress |
-| 1 | Identity, trust, profiles | Planned |
+| 0 | Foundation (scaffold, theme, nav, mock skeleton, seed, demo switcher, i18n structure) | Done |
+| 1 | Identity, trust, profiles | In progress |
 | 2 | Catalog (lender) | Planned |
 | 3 | Discovery (borrower) | Planned |
 | 4 | Booking | Planned |

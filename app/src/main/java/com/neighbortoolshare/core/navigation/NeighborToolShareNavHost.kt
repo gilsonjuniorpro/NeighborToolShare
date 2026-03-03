@@ -15,8 +15,10 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.neighbortoolshare.core.demo.DemoSessionViewModel
 import com.neighbortoolshare.core.demo.domain.DemoProfile
+import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
+import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
-import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute
+import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute as ProfileSelectionScreenRoute
 
 @Composable
 fun NeighborToolShareNavHost(
@@ -50,25 +52,67 @@ fun NeighborToolShareNavHost(
         }
     }
 
+    fun openSignIn() {
+        navController.navigate(SignInRoute)
+    }
+
     NavHost(
         navController = navController,
         startDestination = ProfileSelectionRoute,
         modifier = modifier,
     ) {
         composable<ProfileSelectionRoute> {
-            ProfileSelectionRoute(onProfileChosen = ::navigateToProfile)
+            ProfileSelectionScreenRoute(onProfileChosen = ::navigateToProfile)
         }
         composable<BorrowerHubRoute> {
-            RoleHubRoute(profile = DemoProfile.BORROWER, onSwitchProfile = ::switchProfile)
+            RoleHubRoute(
+                profile = DemoProfile.BORROWER,
+                onSwitchProfile = ::switchProfile,
+                onSignIn = ::openSignIn,
+            )
         }
         composable<LenderHubRoute> {
-            RoleHubRoute(profile = DemoProfile.LENDER, onSwitchProfile = ::switchProfile)
+            RoleHubRoute(
+                profile = DemoProfile.LENDER,
+                onSwitchProfile = ::switchProfile,
+                onSignIn = ::openSignIn,
+            )
         }
         composable<AdminHubRoute> {
-            RoleHubRoute(profile = DemoProfile.ADMIN, onSwitchProfile = ::switchProfile)
+            RoleHubRoute(
+                profile = DemoProfile.ADMIN,
+                onSwitchProfile = ::switchProfile,
+                onSignIn = ::openSignIn,
+            )
         }
         composable<NeighborhoodHubRoute> {
-            RoleHubRoute(profile = DemoProfile.NEIGHBORHOOD, onSwitchProfile = ::switchProfile)
+            RoleHubRoute(
+                profile = DemoProfile.NEIGHBORHOOD,
+                onSwitchProfile = ::switchProfile,
+                onSignIn = ::openSignIn,
+            )
+        }
+        composable<SignInRoute> {
+            SignInScreenRoute(
+                onOtpRequested = { challenge ->
+                    navController.navigate(
+                        OtpRoute(
+                            challengeId = challenge.challengeId,
+                            maskedDestination = challenge.maskedDestination,
+                            demoCodeHint = challenge.demoCodeHint,
+                        ),
+                    )
+                },
+                onBack = { navController.popBackStack() },
+            )
+        }
+        composable<OtpRoute> {
+            OtpScreenRoute(
+                onSignedIn = {
+                    navController.popBackStack(SignInRoute, inclusive = true)
+                },
+                onBack = { navController.popBackStack() },
+            )
         }
     }
 }
