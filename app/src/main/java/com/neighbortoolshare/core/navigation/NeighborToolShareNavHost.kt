@@ -18,6 +18,7 @@ import com.neighbortoolshare.core.demo.domain.DemoProfile
 import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
+import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
 import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute as ProfileSelectionScreenRoute
 
 @Composable
@@ -69,6 +70,7 @@ fun NeighborToolShareNavHost(
                 profile = DemoProfile.BORROWER,
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
+                onOpenProfile = { navController.navigate(ProfileRoute) },
             )
         }
         composable<LenderHubRoute> {
@@ -76,6 +78,7 @@ fun NeighborToolShareNavHost(
                 profile = DemoProfile.LENDER,
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
+                onOpenProfile = { navController.navigate(ProfileRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -83,6 +86,7 @@ fun NeighborToolShareNavHost(
                 profile = DemoProfile.ADMIN,
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
+                onOpenProfile = { navController.navigate(ProfileRoute) },
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -90,6 +94,7 @@ fun NeighborToolShareNavHost(
                 profile = DemoProfile.NEIGHBORHOOD,
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
+                onOpenProfile = { navController.navigate(ProfileRoute) },
             )
         }
         composable<SignInRoute> {
@@ -112,6 +117,12 @@ fun NeighborToolShareNavHost(
                     navController.popBackStack(SignInRoute, inclusive = true)
                 },
                 onBack = { navController.popBackStack() },
+            )
+        }
+        composable<ProfileRoute> {
+            ProfileScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
             )
         }
     }

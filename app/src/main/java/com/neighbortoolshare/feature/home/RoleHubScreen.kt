@@ -22,6 +22,7 @@ fun RoleHubRoute(
     profile: DemoProfile,
     onSwitchProfile: () -> Unit,
     onSignIn: () -> Unit,
+    onOpenProfile: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
@@ -32,6 +33,7 @@ fun RoleHubRoute(
         onSwitchProfile = onSwitchProfile,
         onSignIn = onSignIn,
         onSignOut = viewModel::signOut,
+        onOpenProfile = onOpenProfile,
         modifier = modifier,
     )
 }
@@ -43,6 +45,7 @@ fun RoleHubScreen(
     onSwitchProfile: () -> Unit,
     onSignIn: () -> Unit,
     onSignOut: () -> Unit,
+    onOpenProfile: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {
@@ -78,6 +81,10 @@ fun RoleHubScreen(
                 text = stringResource(R.string.auth_signed_in_as, signedInName),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.secondary,
+            )
+            PrimaryButton(
+                text = stringResource(R.string.profile_open),
+                onClick = onOpenProfile,
             )
             PrimaryButton(
                 text = stringResource(R.string.auth_sign_out),

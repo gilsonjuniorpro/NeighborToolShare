@@ -41,4 +41,16 @@
     <string name="auth_otp_label">Código de 6 dígitos</string>
     <string name="auth_verify_otp">Verificar y continuar</string>
     <string name="auth_verifying_otp">Verificando código</string>
+    <string name="profile_open">Editar perfil</string>
+    <string name="profile_title">Tu perfil</string>
+    <string name="profile_loading">Cargando perfil</string>
+    <string name="profile_name_label">Nombre visible</string>
+    <string name="profile_bio_label">Bio</string>
+    <string name="profile_language_label">Idioma preferido</string>
+    <string name="profile_radius_label">Radio de búsqueda: %1$d km</string>
+    <string name="profile_verification">Verificación: %1$s</string>
+    <string name="profile_save">Guardar perfil</string>
+    <string name="profile_saved">Perfil guardado</string>
+    <string name="profile_sign_in_required_title">Debes iniciar sesión</string>
+    <string name="profile_sign_in_required_supporting">Inicia sesión para editar tu perfil del vecindario.</string>
 </resources>

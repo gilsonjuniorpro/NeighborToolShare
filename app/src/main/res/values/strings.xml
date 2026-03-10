@@ -41,4 +41,16 @@
     <string name="auth_otp_label">6-digit code</string>
     <string name="auth_verify_otp">Verify and continue</string>
     <string name="auth_verifying_otp">Verifying code</string>
+    <string name="profile_open">Edit profile</string>
+    <string name="profile_title">Your profile</string>
+    <string name="profile_loading">Loading profile</string>
+    <string name="profile_name_label">Display name</string>
+    <string name="profile_bio_label">Bio</string>
+    <string name="profile_language_label">Language preference</string>
+    <string name="profile_radius_label">Search radius: %1$d km</string>
+    <string name="profile_verification">Verification: %1$s</string>
+    <string name="profile_save">Save profile</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="profile_sign_in_required_title">Sign in required</string>
+    <string name="profile_sign_in_required_supporting">Sign in to edit your neighborhood profile.</string>
 </resources>
