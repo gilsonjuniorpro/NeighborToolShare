@@ -53,4 +53,25 @@
     <string name="profile_saved">Profile saved</string>
     <string name="profile_sign_in_required_title">Sign in required</string>
     <string name="profile_sign_in_required_supporting">Sign in to edit your neighborhood profile.</string>
+    <string name="address_open">Addresses</string>
+    <string name="address_title">Neighborhood address</string>
+    <string name="address_supporting">Pick an approximate pin. Exact street stays hidden until a booking is confirmed.</string>
+    <string name="address_loading">Loading addresses</string>
+    <string name="address_pins_label">Approximate pins</string>
+    <string name="address_public_preview">Public preview: %1$s</string>
+    <string name="address_exact_hidden">Exact street is hidden until booking confirmation.</string>
+    <string name="address_saved_label">Saved for this account</string>
+    <string name="address_save">Save selected pin</string>
+    <string name="address_saved">Address saved</string>
+    <string name="address_sign_in_required">Sign in to manage addresses</string>
+    <string name="verification_open">Verification</string>
+    <string name="verification_title">Trust verification</string>
+    <string name="verification_loading">Updating verification</string>
+    <string name="verification_level">Current level: %1$s</string>
+    <string name="verification_high_risk_unlocked">High-risk tool categories are unlocked.</string>
+    <string name="verification_high_risk_locked">Complete ID verification to unlock high-risk tools.</string>
+    <string name="verification_address_cta">Simulate address verification</string>
+    <string name="verification_id_cta">Simulate ID verification</string>
+    <string name="verification_updated">Verification updated</string>
+    <string name="verification_sign_in_required">Sign in to manage verification</string>
 </resources>

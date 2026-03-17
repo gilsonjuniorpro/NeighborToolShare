@@ -53,4 +53,25 @@
     <string name="profile_saved">Perfil guardado</string>
     <string name="profile_sign_in_required_title">Debes iniciar sesión</string>
     <string name="profile_sign_in_required_supporting">Inicia sesión para editar tu perfil del vecindario.</string>
+    <string name="address_open">Direcciones</string>
+    <string name="address_title">Dirección del vecindario</string>
+    <string name="address_supporting">Elige un pin aproximado. La calle exacta permanece oculta hasta confirmar la reserva.</string>
+    <string name="address_loading">Cargando direcciones</string>
+    <string name="address_pins_label">Pins aproximados</string>
+    <string name="address_public_preview">Vista pública: %1$s</string>
+    <string name="address_exact_hidden">La calle exacta se oculta hasta confirmar la reserva.</string>
+    <string name="address_saved_label">Guardadas en esta cuenta</string>
+    <string name="address_save">Guardar pin seleccionado</string>
+    <string name="address_saved">Dirección guardada</string>
+    <string name="address_sign_in_required">Inicia sesión para gestionar direcciones</string>
+    <string name="verification_open">Verificación</string>
+    <string name="verification_title">Verificación de confianza</string>
+    <string name="verification_loading">Actualizando verificación</string>
+    <string name="verification_level">Nivel actual: %1$s</string>
+    <string name="verification_high_risk_unlocked">Categorías de alto riesgo desbloqueadas.</string>
+    <string name="verification_high_risk_locked">Completa la verificación de identidad para desbloquear herramientas de alto riesgo.</string>
+    <string name="verification_address_cta">Simular verificación de dirección</string>
+    <string name="verification_id_cta">Simular verificación de identidad</string>
+    <string name="verification_updated">Verificación actualizada</string>
+    <string name="verification_sign_in_required">Inicia sesión para gestionar la verificación</string>
 </resources>
