@@ -74,4 +74,12 @@
     <string name="verification_id_cta">Simuler la vérification d’identité</string>
     <string name="verification_updated">Vérification mise à jour</string>
     <string name="verification_sign_in_required">Connectez-vous pour gérer la vérification</string>
+    <string name="inventory_open">Inventaire d’outils</string>
+    <string name="inventory_title">Inventaire du prêteur</string>
+    <string name="inventory_supporting">Outils seed du catalogue mock hors ligne.</string>
+    <string name="inventory_loading">Chargement de l’inventaire</string>
+    <string name="inventory_empty_title">Aucun outil listé</string>
+    <string name="inventory_empty_supporting">Restaurez les données de démo ou publiez un outil.</string>
+    <string name="inventory_item_meta">%1$s · %2$s · %3$s</string>
+    <string name="inventory_deposit_label">Dépôt suggéré</string>
 </resources>

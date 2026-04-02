@@ -74,4 +74,12 @@
     <string name="verification_id_cta">Simulate ID verification</string>
     <string name="verification_updated">Verification updated</string>
     <string name="verification_sign_in_required">Sign in to manage verification</string>
+    <string name="inventory_open">Tool inventory</string>
+    <string name="inventory_title">Lender inventory</string>
+    <string name="inventory_supporting">Seeded tools from the offline mock catalog.</string>
+    <string name="inventory_loading">Loading inventory</string>
+    <string name="inventory_empty_title">No tools listed</string>
+    <string name="inventory_empty_supporting">Restore demo data or publish a tool to fill this list.</string>
+    <string name="inventory_item_meta">%1$s · %2$s · %3$s</string>
+    <string name="inventory_deposit_label">Suggested deposit</string>
 </resources>
