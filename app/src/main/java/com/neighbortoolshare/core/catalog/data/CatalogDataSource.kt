@@ -5,4 +5,5 @@ import com.neighbortoolshare.core.result.AppResult
 
 interface CatalogDataSource {
     suspend fun listItems(): AppResult<List<ToolItemDto>>
+    suspend fun createItem(item: ToolItemDto): AppResult<ToolItemDto>
 }
