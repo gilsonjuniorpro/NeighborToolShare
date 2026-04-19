@@ -42,4 +42,27 @@ class MockCatalogApi @Inject constructor(
             stored
         }
     }
+
+    override suspend fun updateItem(item: ToolItemDto): AppResult<ToolItemDto> {
+        if (items.none { it.id == item.id }) {
+            return AppResult.failure(AppError.NotFound(resourceId = item.id))
+        }
+        if (ProhibitedCategories.isProhibited(item.category)) {
+            return AppResult.failure(AppError.Domain.ProhibitedCategory)
+        }
+        return simulator.run {
+            items = items.map { if (it.id == item.id) item else it }
+            item
+        }
+    }
+
+    override suspend fun setItemStatus(itemId: String, status: String): AppResult<ToolItemDto> {
+        val existing = items.firstOrNull { it.id == itemId }
+            ?: return AppResult.failure(AppError.NotFound(resourceId = itemId))
+        return simulator.run {
+            val updated = existing.copy(status = status)
+            items = items.map { if (it.id == itemId) updated else it }
+            updated
+        }
+    }
 }
