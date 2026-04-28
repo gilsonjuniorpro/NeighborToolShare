@@ -82,4 +82,13 @@
     <string name="inventory_empty_supporting">Restore demo data or publish a tool to fill this list.</string>
     <string name="inventory_item_meta">%1$s · %2$s · %3$s</string>
     <string name="inventory_deposit_label">Suggested deposit</string>
+    <string name="item_editor_open">Add tool</string>
+    <string name="item_editor_title">Tool editor</string>
+    <string name="item_editor_name_label">Title</string>
+    <string name="item_editor_price_label">Daily price (minor units)</string>
+    <string name="item_editor_photos_label">Photo count (min 2)</string>
+    <string name="item_editor_fee_preview">Platform fee preview: %1$s</string>
+    <string name="item_editor_deposit_preview">Suggested deposit: %1$s</string>
+    <string name="item_editor_save_draft">Save draft</string>
+    <string name="item_editor_saved">Draft saved</string>
 </resources>
