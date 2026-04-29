@@ -26,6 +26,7 @@ fun RoleHubRoute(
     onOpenAddress: () -> Unit,
     onOpenVerification: () -> Unit,
     onOpenInventory: (() -> Unit)? = null,
+    onOpenItemEditor: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
@@ -40,6 +41,7 @@ fun RoleHubRoute(
         onOpenAddress = onOpenAddress,
         onOpenVerification = onOpenVerification,
         onOpenInventory = onOpenInventory,
+        onOpenItemEditor = onOpenItemEditor,
         modifier = modifier,
     )
 }
@@ -55,6 +57,7 @@ fun RoleHubScreen(
     onOpenAddress: () -> Unit,
     onOpenVerification: () -> Unit,
     onOpenInventory: (() -> Unit)? = null,
+    onOpenItemEditor: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {
@@ -107,6 +110,12 @@ fun RoleHubScreen(
                 PrimaryButton(
                     text = stringResource(R.string.inventory_open),
                     onClick = onOpenInventory,
+                )
+            }
+            if (onOpenItemEditor != null) {
+                PrimaryButton(
+                    text = stringResource(R.string.item_editor_open),
+                    onClick = onOpenItemEditor,
                 )
             }
             PrimaryButton(
