@@ -91,4 +91,15 @@
     <string name="item_editor_deposit_preview">Suggested deposit: %1$s</string>
     <string name="item_editor_save_draft">Save draft</string>
     <string name="item_editor_saved">Draft saved</string>
+    <string name="discovery_open">Discover tools</string>
+    <string name="discovery_title">Near you</string>
+    <string name="discovery_loading">Loading nearby tools</string>
+    <string name="discovery_empty_title">No tools nearby</string>
+    <string name="discovery_empty_supporting">Restore demo data or widen your search radius.</string>
+    <string name="discovery_section_near_you">Near you</string>
+    <string name="discovery_section_available_today">Available today</string>
+    <string name="discovery_section_low_deposit">Low deposit</string>
+    <string name="discovery_section_popular">Popular in neighborhood</string>
+    <string name="discovery_item_meta">%1$s · %2$s</string>
+    <string name="search_open">Search tools</string>
 </resources>

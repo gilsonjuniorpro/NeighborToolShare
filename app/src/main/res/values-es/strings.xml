@@ -91,4 +91,15 @@
     <string name="item_editor_deposit_preview">Depósito sugerido: %1$s</string>
     <string name="item_editor_save_draft">Guardar borrador</string>
     <string name="item_editor_saved">Borrador guardado</string>
+    <string name="discovery_open">Descubrir herramientas</string>
+    <string name="discovery_title">Cerca de ti</string>
+    <string name="discovery_loading">Cargando herramientas cercanas</string>
+    <string name="discovery_empty_title">No hay herramientas cerca</string>
+    <string name="discovery_empty_supporting">Restaura los datos de demostración o amplía el radio de búsqueda.</string>
+    <string name="discovery_section_near_you">Cerca de ti</string>
+    <string name="discovery_section_available_today">Disponible hoy</string>
+    <string name="discovery_section_low_deposit">Depósito bajo</string>
+    <string name="discovery_section_popular">Popular en el barrio</string>
+    <string name="discovery_item_meta">%1$s · %2$s</string>
+    <string name="search_open">Buscar herramientas</string>
 </resources>
