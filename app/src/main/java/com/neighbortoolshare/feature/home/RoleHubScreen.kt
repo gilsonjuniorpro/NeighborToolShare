@@ -27,6 +27,7 @@ fun RoleHubRoute(
     onOpenVerification: () -> Unit,
     onOpenInventory: (() -> Unit)? = null,
     onOpenItemEditor: (() -> Unit)? = null,
+    onOpenDiscovery: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
@@ -42,6 +43,7 @@ fun RoleHubRoute(
         onOpenVerification = onOpenVerification,
         onOpenInventory = onOpenInventory,
         onOpenItemEditor = onOpenItemEditor,
+        onOpenDiscovery = onOpenDiscovery,
         modifier = modifier,
     )
 }
@@ -58,6 +60,7 @@ fun RoleHubScreen(
     onOpenVerification: () -> Unit,
     onOpenInventory: (() -> Unit)? = null,
     onOpenItemEditor: (() -> Unit)? = null,
+    onOpenDiscovery: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {
@@ -131,6 +134,12 @@ fun RoleHubScreen(
             PrimaryButton(
                 text = stringResource(R.string.auth_sign_in_cta),
                 onClick = onSignIn,
+            )
+        }
+        if (onOpenDiscovery != null) {
+            PrimaryButton(
+                text = stringResource(R.string.discovery_open),
+                onClick = onOpenDiscovery,
             )
         }
         PrimaryButton(

@@ -19,6 +19,7 @@ import com.neighbortoolshare.feature.address.AddressRoute as AddressScreenRoute
 import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.catalog.InventoryRoute as InventoryScreenRoute
+import com.neighbortoolshare.feature.discovery.DiscoveryHomeRoute as DiscoveryHomeScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -79,6 +80,7 @@ fun NeighborToolShareNavHost(
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
                 onOpenItemEditor = null,
+                onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
             )
         }
         composable<LenderHubRoute> {
@@ -115,6 +117,7 @@ fun NeighborToolShareNavHost(
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
                 onOpenItemEditor = null,
+                onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
             )
         }
         composable<SignInRoute> {
@@ -155,6 +158,13 @@ fun NeighborToolShareNavHost(
             VerificationScreenRoute(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
+            )
+        }
+        composable<DiscoveryHomeRoute> {
+            DiscoveryHomeScreenRoute(
+                onBack = { navController.popBackStack() },
+                onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
+                onOpenSearch = { navController.navigate(SearchRoute) },
             )
         }
         composable<InventoryRoute> {
