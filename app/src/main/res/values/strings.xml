@@ -102,4 +102,11 @@
     <string name="discovery_section_popular">Popular in neighborhood</string>
     <string name="discovery_item_meta">%1$s · %2$s</string>
     <string name="search_open">Search tools</string>
+    <string name="search_title">Search tools</string>
+    <string name="search_query_label">What do you need?</string>
+    <string name="search_action">Search</string>
+    <string name="search_loading">Searching nearby tools</string>
+    <string name="search_empty_title">No matching tools</string>
+    <string name="search_empty_supporting">Try another keyword or clear filters.</string>
+    <string name="search_idle_supporting">Search drills, ladders, and more in your neighborhood.</string>
 </resources>
