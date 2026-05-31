@@ -25,6 +25,9 @@ class CatalogRepositoryImpl @Inject constructor(
     override suspend fun listItems(): AppResult<List<ToolItemSummary>> =
         dataSource.listItems().map { dtos -> dtos.map { it.toSummary() } }
 
+    override suspend fun getItem(itemId: String): AppResult<ToolItemSummary> =
+        dataSource.getItem(itemId).map { it.toSummary() }
+
     override suspend fun createItem(draft: ToolItemDraft): AppResult<ToolItemSummary> =
         dataSource.createItem(draft.toDto()).map { it.toSummary() }
 

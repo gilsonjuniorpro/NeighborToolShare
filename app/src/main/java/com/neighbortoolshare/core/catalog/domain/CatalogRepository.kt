@@ -6,6 +6,7 @@ import kotlinx.coroutines.flow.Flow
 interface CatalogRepository {
     fun observeItems(): Flow<List<ToolItemSummary>>
     suspend fun listItems(): AppResult<List<ToolItemSummary>>
+    suspend fun getItem(itemId: String): AppResult<ToolItemSummary>
     suspend fun createItem(draft: ToolItemDraft): AppResult<ToolItemSummary>
     suspend fun updateItem(draft: ToolItemDraft): AppResult<ToolItemSummary>
     suspend fun setItemStatus(itemId: String, status: ItemStatus): AppResult<ToolItemSummary>
