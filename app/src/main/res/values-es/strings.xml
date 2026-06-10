@@ -117,4 +117,12 @@
     <string name="item_detail_deposit">Depósito en garantía</string>
     <string name="item_detail_status">Estado: %1$s</string>
     <string name="item_detail_request_booking">Solicitar reserva</string>
+    <string name="booking_request_title">Solicitar reserva</string>
+    <string name="booking_request_loading">Cargando detalles de la reserva</string>
+    <string name="booking_request_message_label">Mensaje al prestamista</string>
+    <string name="booking_request_submit">Enviar solicitud</string>
+    <string name="booking_request_submitting">Enviando solicitud…</string>
+    <string name="booking_request_success_title">Solicitud enviada</string>
+    <string name="booking_request_success_supporting">Tu reserva está pendiente de confirmación del prestamista.</string>
+    <string name="booking_request_booking_id">Reserva %1$s</string>
 </resources>
