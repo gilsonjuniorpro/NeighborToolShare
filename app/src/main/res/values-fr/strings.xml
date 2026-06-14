@@ -125,4 +125,11 @@
     <string name="booking_request_success_title">Demande envoyée</string>
     <string name="booking_request_success_supporting">Votre réservation est en attente de confirmation du prêteur.</string>
     <string name="booking_request_booking_id">Réservation %1$s</string>
+    <string name="borrower_bookings_open">Mes réservations</string>
+    <string name="borrower_bookings_title">Mes réservations</string>
+    <string name="borrower_bookings_loading">Chargement de vos réservations</string>
+    <string name="borrower_bookings_empty_title">Aucune réservation pour l’instant</string>
+    <string name="borrower_bookings_empty_supporting">Découvrez un outil à proximité et envoyez une demande de location.</string>
+    <string name="borrower_bookings_signed_out">Connectez-vous pour voir vos réservations.</string>
+    <string name="borrower_bookings_row">%1$s · %2$s</string>
 </resources>

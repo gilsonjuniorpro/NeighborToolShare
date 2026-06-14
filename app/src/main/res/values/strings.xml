@@ -125,4 +125,11 @@
     <string name="booking_request_success_title">Request sent</string>
     <string name="booking_request_success_supporting">Your booking is pending lender confirmation.</string>
     <string name="booking_request_booking_id">Booking %1$s</string>
+    <string name="borrower_bookings_open">My bookings</string>
+    <string name="borrower_bookings_title">My bookings</string>
+    <string name="borrower_bookings_loading">Loading your bookings</string>
+    <string name="borrower_bookings_empty_title">No bookings yet</string>
+    <string name="borrower_bookings_empty_supporting">Discover a nearby tool and send a rental request.</string>
+    <string name="borrower_bookings_signed_out">Sign in to see your bookings.</string>
+    <string name="borrower_bookings_row">%1$s · %2$s</string>
 </resources>
