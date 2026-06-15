@@ -23,6 +23,7 @@ import com.neighbortoolshare.feature.discovery.DiscoveryHomeRoute as DiscoveryHo
 import com.neighbortoolshare.feature.discovery.SearchRoute as SearchScreenRoute
 import com.neighbortoolshare.feature.discovery.ItemDetailRoute as ItemDetailScreenRoute
 import com.neighbortoolshare.feature.booking.BookingRequestRoute as BookingRequestScreenRoute
+import com.neighbortoolshare.feature.booking.BorrowerBookingsRoute as BorrowerBookingsScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -84,6 +85,7 @@ fun NeighborToolShareNavHost(
                 onOpenInventory = null,
                 onOpenItemEditor = null,
                 onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
+                onOpenBookings = { navController.navigate(BorrowerBookingsRoute) },
             )
         }
         composable<LenderHubRoute> {
@@ -185,6 +187,12 @@ fun NeighborToolShareNavHost(
         composable<BookingRequestRoute> {
             BookingRequestScreenRoute(
                 onBack = { navController.popBackStack() },
+            )
+        }
+        composable<BorrowerBookingsRoute> {
+            BorrowerBookingsScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
             )
         }
         composable<InventoryRoute> {
