@@ -67,6 +67,9 @@ class MockBookingApi @Inject constructor(
     override suspend fun listBookingsForBorrower(userId: String): AppResult<List<Booking>> =
         simulator.run { bookings.filter { it.borrowerUserId == userId } }
 
+    override suspend fun listBookingsForLender(userId: String): AppResult<List<Booking>> =
+        simulator.run { bookings.filter { it.lenderUserId == userId } }
+
     override suspend fun transition(bookingId: String, to: BookingStatus): AppResult<Booking> {
         val existing = bookings.firstOrNull { it.id == bookingId }
             ?: return AppResult.failure(AppError.NotFound(resourceId = bookingId))
