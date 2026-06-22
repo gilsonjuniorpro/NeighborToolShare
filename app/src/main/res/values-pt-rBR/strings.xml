@@ -132,4 +132,11 @@
     <string name="borrower_bookings_empty_supporting">Descubra uma ferramenta próxima e envie um pedido de aluguel.</string>
     <string name="borrower_bookings_signed_out">Entre para ver suas reservas.</string>
     <string name="borrower_bookings_row">%1$s · %2$s</string>
+    <string name="lender_bookings_open">Reservas recebidas</string>
+    <string name="lender_bookings_title">Reservas recebidas</string>
+    <string name="lender_bookings_loading">Carregando reservas recebidas</string>
+    <string name="lender_bookings_empty_title">Nenhum pedido de reserva</string>
+    <string name="lender_bookings_empty_supporting">Quando vizinhos solicitarem suas ferramentas, eles aparecerão aqui.</string>
+    <string name="lender_bookings_signed_out">Entre para gerenciar pedidos de reserva.</string>
+    <string name="lender_bookings_confirm">Confirmar reserva</string>
 </resources>
