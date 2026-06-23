@@ -147,7 +147,13 @@ fun RoleHubScreen(
         }
         if (onOpenBookings != null) {
             PrimaryButton(
-                text = stringResource(R.string.borrower_bookings_open),
+                text = stringResource(
+                    if (profile == DemoProfile.LENDER) {
+                        R.string.lender_bookings_open
+                    } else {
+                        R.string.borrower_bookings_open
+                    },
+                ),
                 onClick = onOpenBookings,
             )
         }
