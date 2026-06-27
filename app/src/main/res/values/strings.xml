@@ -139,4 +139,6 @@
     <string name="lender_bookings_empty_supporting">When neighbors request your tools, they will show up here.</string>
     <string name="lender_bookings_signed_out">Sign in to manage booking requests.</string>
     <string name="lender_bookings_confirm">Confirm booking</string>
+    <string name="item_detail_favorite_add">Save tool</string>
+    <string name="item_detail_favorite_remove">Remove saved tool</string>
 </resources>

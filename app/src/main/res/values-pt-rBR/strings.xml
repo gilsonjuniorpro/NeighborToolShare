@@ -139,4 +139,6 @@
     <string name="lender_bookings_empty_supporting">Quando vizinhos solicitarem suas ferramentas, eles aparecerão aqui.</string>
     <string name="lender_bookings_signed_out">Entre para gerenciar pedidos de reserva.</string>
     <string name="lender_bookings_confirm">Confirmar reserva</string>
+    <string name="item_detail_favorite_add">Salvar ferramenta</string>
+    <string name="item_detail_favorite_remove">Remover ferramenta salva</string>
 </resources>
