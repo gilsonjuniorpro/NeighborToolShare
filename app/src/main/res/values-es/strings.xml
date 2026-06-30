@@ -141,4 +141,9 @@
     <string name="lender_bookings_confirm">Confirmar reserva</string>
     <string name="item_detail_favorite_add">Guardar herramienta</string>
     <string name="item_detail_favorite_remove">Quitar herramienta guardada</string>
+    <string name="map_list_open">Mapa y lista</string>
+    <string name="map_list_title">Mapa cercano</string>
+    <string name="map_list_placeholder">La vista previa del mapa está sin conexión en esta demo. Usa la lista de abajo.</string>
+    <string name="map_list_switch_list">Mostrar lista</string>
+    <string name="map_list_switch_map">Mostrar mapa</string>
 </resources>
