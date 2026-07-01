@@ -34,6 +34,7 @@ fun DiscoveryHomeRoute(
     onBack: () -> Unit,
     onOpenItem: (String) -> Unit,
     onOpenSearch: () -> Unit,
+    onOpenMapList: () -> Unit,
     viewModel: DiscoveryHomeViewModel = hiltViewModel(),
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -55,6 +56,7 @@ fun DiscoveryHomeRoute(
             sections = state.sections,
             onOpenItem = onOpenItem,
             onOpenSearch = onOpenSearch,
+            onOpenMapList = onOpenMapList,
             onBack = onBack,
             onRetry = viewModel::refresh,
         )
@@ -66,6 +68,7 @@ fun DiscoveryHomeScreen(
     sections: List<HomeSection>,
     onOpenItem: (String) -> Unit,
     onOpenSearch: () -> Unit,
+    onOpenMapList: () -> Unit,
     onBack: () -> Unit,
     onRetry: () -> Unit,
     modifier: Modifier = Modifier,
@@ -83,6 +86,7 @@ fun DiscoveryHomeScreen(
             color = MaterialTheme.colorScheme.primary,
         )
         PrimaryButton(text = stringResource(R.string.search_open), onClick = onOpenSearch)
+        PrimaryButton(text = stringResource(R.string.map_list_open), onClick = onOpenMapList)
         sections.forEach { section ->
             if (section.items.isEmpty()) return@forEach
             Text(
