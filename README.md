@@ -11,12 +11,12 @@ Application ID: `com.neighbortoolshare`
 
 ## What the app does
 
-| Role | Planned experience |
-|------|--------------------|
-| **Borrower** | Discover nearby tools, reserve a slot, authorize a deposit hold, complete pickup/return checklists, rate the lender. |
-| **Lender** | List tools with pricing and availability, accept or refuse requests, inspect returns, release or dispute deposits, request payouts. |
-| **Admin / operations** | Review disputes, evidence packages, deposit decisions, and suspensions. |
-| **Neighborhood / trust** | Verification status, reputation bands, building/street groups. |
+| Role | What you can do today |
+|------|------------------------|
+| **Borrower** | Switch into the borrower hub, sign in with demo OTP, edit profile/address/verification, discover nearby tools, search, open item detail, save favorites, request a booking, and review My bookings. |
+| **Lender** | Open inventory and the tool editor, review incoming booking requests, and confirm requests (deposit hold is authorized on confirm). |
+| **Admin / operations** | Enter the admin hub (dispute queue UI comes next). |
+| **Neighborhood / trust** | Enter the neighborhood hub for trust/reputation demos. |
 
 Money is stored in **minor units** (default currency `USD` in seed data) with a separate rental charge and deposit hold.
 
@@ -24,31 +24,48 @@ Money is stored in **minor units** (default currency `USD` in seed data) with a 
 
 ## Screenshots
 
-Placeholder slots — filled as each screen lands (`docs/screenshots/`).
+Captured on a Pixel 9 Pro XL emulator (`docs/screenshots/`).  
+Regenerate with `python3 docs/capture_screenshots.py` (debug build installed on a running emulator/device).
 
 ### Shared
 
-| Home (scaffold) | Demo profile switcher |
-| --- | --- |
-| ![Home scaffold](docs/screenshots/01-home-scaffold.png) | ![Demo switcher](docs/screenshots/02-demo-switcher.png) |
+| Profile selection | Sign in | OTP |
+| --- | --- | --- |
+| ![Profile selection](docs/screenshots/01-profile-selection.png) | ![Sign in](docs/screenshots/03-sign-in.png) | ![OTP](docs/screenshots/04-otp.png) |
 
 ### Borrower
 
-| Discovery | Item detail | Booking | Pickup checklist | Return checklist |
-| --- | --- | --- | --- | --- |
-| ![Discovery](docs/screenshots/03-discovery.png) | ![Item detail](docs/screenshots/04-item-detail.png) | ![Booking](docs/screenshots/05-booking.png) | ![Pickup](docs/screenshots/06-pickup-checklist.png) | ![Return](docs/screenshots/07-return-checklist.png) |
+| Borrower hub | Profile | Address |
+| --- | --- | --- |
+| ![Borrower hub](docs/screenshots/05-borrower-hub-signed-in.png) | ![Profile](docs/screenshots/06-profile.png) | ![Address](docs/screenshots/07-address.png) |
+
+| Verification | Discovery | Search results |
+| --- | --- | --- |
+| ![Verification](docs/screenshots/08-verification.png) | ![Discovery](docs/screenshots/09-discovery.png) | ![Search results](docs/screenshots/10-search-results.png) |
+
+| Item detail | Booking request | Map / list |
+| --- | --- | --- |
+| ![Item detail](docs/screenshots/11-item-detail.png) | ![Booking request](docs/screenshots/12-booking-request.png) | ![Map list](docs/screenshots/13-map-list.png) |
+
+| My bookings |
+| --- |
+| ![Borrower bookings](docs/screenshots/14-borrower-bookings.png) |
 
 ### Lender
 
-| Inventory | Item editor | Incoming requests | Return review | Wallet |
-| --- | --- | --- | --- | --- |
-| ![Inventory](docs/screenshots/08-lender-inventory.png) | ![Editor](docs/screenshots/09-item-editor.png) | ![Requests](docs/screenshots/10-incoming-requests.png) | ![Return review](docs/screenshots/11-return-review.png) | ![Wallet](docs/screenshots/12-wallet.png) |
+| Lender hub | Inventory | Item editor |
+| --- | --- | --- |
+| ![Lender hub](docs/screenshots/15-lender-hub-signed-in.png) | ![Inventory](docs/screenshots/16-lender-inventory.png) | ![Item editor](docs/screenshots/17-item-editor.png) |
 
-### Admin & trust
+| Incoming bookings |
+| --- |
+| ![Incoming bookings](docs/screenshots/18-incoming-bookings.png) |
 
-| Dispute queue | Profile / reputation |
+### Admin & neighborhood
+
+| Admin hub | Neighborhood hub |
 | --- | --- |
-| ![Disputes](docs/screenshots/13-dispute-queue.png) | ![Reputation](docs/screenshots/14-reputation.png) |
+| ![Admin hub](docs/screenshots/19-admin-hub.png) | ![Neighborhood hub](docs/screenshots/20-neighborhood-hub.png) |
 
 ---
 
@@ -64,6 +81,12 @@ Placeholder slots — filled as each screen lands (`docs/screenshots/`).
 
 No network account, maps API key, or payment credentials are required for the offline demo.
 
+Demo sign-in (OTP always `123456`):
+
+- `ava@neighbor.demo` — borrower
+- `marcus@neighbor.demo` — lender
+- `admin@neighbor.demo` — admin
+
 ---
 
 ## How to test
@@ -71,6 +94,8 @@ No network account, maps API key, or payment credentials are required for the of
 ```bash
 ./gradlew assembleDebug lintDebug testDebugUnitTest
 ```
+
+Instrumented Compose tests live under `app/src/androidTest/`.
 
 ---
 
@@ -83,13 +108,14 @@ Compose screen → ViewModel → repository contract → data source → Mock AP
 - **UI:** Jetpack Compose, Material 3, unidirectional state (`Loading | Empty | Content | Error`).
 - **DI:** Hilt (mock data sources bound for the demo environment).
 - **Navigation:** typed Compose Navigation routes.
+- **Persistence:** DataStore for demo session, auth session, and favorites.
 - **i18n:** English (default), Portuguese (Brazil), Spanish, French.
 
 ---
 
 ## Demo profiles
 
-Coming in a later slice: borrower, lender, admin, and neighborhood/trust profiles sharing one mock source of truth, plus a scenario switcher (accept, refuse, no-show, deposit decline, damage, auto-release, overdue, paused item, unverified block).
+Use **Choose a demo profile** to switch roles. **Restore demo data** reloads the offline seed catalog. The last selected profile is saved on device.
 
 ---
 
@@ -97,21 +123,21 @@ Coming in a later slice: borrower, lender, admin, and neighborhood/trust profile
 
 | Phase | Focus | Status |
 |-------|--------|--------|
-| 0 | Foundation (scaffold, theme, nav, mock skeleton, seed, demo switcher, i18n structure) | Done |
-| 1 | Identity, trust, profiles | In progress (auth, profile, address, verification) |
-| 2 | Catalog (lender) | Planned |
-| 3 | Discovery (borrower) | Planned |
-| 4 | Booking | Planned |
-| 5 | Escrow / digital deposit | Planned |
+| 0 | Foundation (scaffold, theme, nav, mock skeleton, seed, demo switcher, i18n) | Done |
+| 1 | Identity, trust, profiles | Done (auth OTP, profile, address, verification) |
+| 2 | Catalog (lender) | Done (inventory, editor, mock CRUD) |
+| 3 | Discovery (borrower) | Done (home rails, search, item detail, map/list shell, favorites) |
+| 4 | Booking | In progress (request, borrower/lender lists, confirm) |
+| 5 | Escrow / digital deposit | In progress (mock authorize on confirm) |
 | 6 | Pickup handoff + checklist | Planned |
 | 7 | During loan | Planned |
 | 8 | Return checklist | Planned |
 | 9 | Reputation & reviews | Planned |
-| 10 | Chat & notifications | Planned |
+| 10 | Chat & notifications | In progress (notify-when-available mock) |
 | 11 | Wallet & payouts | Planned |
-| 12 | Disputes & admin | Planned |
+| 12 | Disputes & admin | In progress (dispute mock API; admin UI next) |
 | 13 | Neighborhood / community | Planned |
-| 14 | Demo ops, polish, quality | Planned |
+| 14 | Demo ops, polish, quality | In progress |
 
 ---
 
