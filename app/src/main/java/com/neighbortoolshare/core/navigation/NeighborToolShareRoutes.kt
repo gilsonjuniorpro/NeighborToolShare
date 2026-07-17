@@ -60,6 +60,12 @@ data object BorrowerBookingsRoute
 data object LenderBookingsRoute
 
 @Serializable
+data class PickupChecklistRoute(val bookingId: String)
+
+@Serializable
+data class ReturnChecklistRoute(val bookingId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
