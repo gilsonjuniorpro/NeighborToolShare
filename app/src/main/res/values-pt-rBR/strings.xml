@@ -146,4 +146,13 @@
     <string name="map_list_placeholder">A prévia do mapa está offline nesta demonstração. Use a lista abaixo.</string>
     <string name="map_list_switch_list">Mostrar lista</string>
     <string name="map_list_switch_map">Mostrar mapa</string>
+    <string name="pickup_checklist_title">Checklist de retirada</string>
+    <string name="pickup_checklist_loading">Carregando checklist de retirada</string>
+    <string name="pickup_checklist_missing">Fotos faltando: %1$s</string>
+    <string name="pickup_checklist_add_photo">Adicionar foto %1$s</string>
+    <string name="pickup_checklist_borrower_confirm">Locatário confirmou a entrega</string>
+    <string name="pickup_checklist_lender_confirm">Locador confirmou a entrega</string>
+    <string name="pickup_checklist_save">Salvar checklist</string>
+    <string name="pickup_checklist_complete">Checklist completo</string>
+    <string name="pickup_checklist_open">Checklist de retirada</string>
 </resources>
