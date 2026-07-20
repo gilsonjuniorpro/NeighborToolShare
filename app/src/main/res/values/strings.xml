@@ -155,4 +155,10 @@
     <string name="pickup_checklist_save">Save checklist</string>
     <string name="pickup_checklist_complete">Checklist complete</string>
     <string name="pickup_checklist_open">Pickup checklist</string>
+    <string name="return_checklist_title">Return checklist</string>
+    <string name="return_checklist_loading">Loading return checklist</string>
+    <string name="return_checklist_damage">Report damage</string>
+    <string name="return_checklist_save">Save return checklist</string>
+    <string name="return_checklist_open">Return checklist</string>
+    <string name="return_checklist_complete">Return checklist complete</string>
 </resources>

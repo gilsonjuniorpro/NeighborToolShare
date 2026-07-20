@@ -155,4 +155,10 @@
     <string name="pickup_checklist_save">Enregistrer la checklist</string>
     <string name="pickup_checklist_complete">Checklist terminée</string>
     <string name="pickup_checklist_open">Checklist de retrait</string>
+    <string name="return_checklist_title">Checklist de retour</string>
+    <string name="return_checklist_loading">Chargement de la checklist de retour</string>
+    <string name="return_checklist_damage">Signaler un dommage</string>
+    <string name="return_checklist_save">Enregistrer la checklist de retour</string>
+    <string name="return_checklist_open">Checklist de retour</string>
+    <string name="return_checklist_complete">Checklist de retour terminée</string>
 </resources>
