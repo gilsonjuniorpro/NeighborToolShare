@@ -161,4 +161,15 @@
     <string name="return_checklist_save">Salvar checklist de devolução</string>
     <string name="return_checklist_open">Checklist de devolução</string>
     <string name="return_checklist_complete">Checklist de devolução completo</string>
+    <string name="booking_detail_title">Detalhe da reserva</string>
+    <string name="booking_detail_loading">Carregando reserva</string>
+    <string name="booking_detail_status">Status: %1$s</string>
+    <string name="booking_detail_ready">Marcar pronto para retirada</string>
+    <string name="booking_detail_start">Iniciar empréstimo ativo</string>
+    <string name="booking_detail_return">Marcar devolução pendente</string>
+    <string name="booking_detail_complete">Concluir reserva</string>
+    <string name="booking_detail_open_pickup">Abrir checklist de retirada</string>
+    <string name="booking_detail_open_return">Abrir checklist de devolução</string>
+    <string name="booking_detail_open_deposit">Liberar depósito</string>
+    <string name="booking_detail_open_dispute">Abrir disputa</string>
 </resources>
