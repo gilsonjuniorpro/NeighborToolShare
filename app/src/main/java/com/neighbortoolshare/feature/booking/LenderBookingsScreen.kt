@@ -1,5 +1,6 @@
 package com.neighbortoolshare.feature.booking
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,6 +30,7 @@ import com.neighbortoolshare.core.ui.PrimaryButton
 fun LenderBookingsRoute(
     onBack: () -> Unit,
     onSignIn: () -> Unit,
+    onOpenBooking: (String) -> Unit,
     viewModel: LenderBookingsViewModel = hiltViewModel(),
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -54,6 +56,7 @@ fun LenderBookingsRoute(
         is LenderBookingsUiState.Content -> LenderBookingsScreen(
             bookings = state.bookings,
             onConfirm = viewModel::confirm,
+            onOpenBooking = onOpenBooking,
             onBack = onBack,
             onRetry = viewModel::refresh,
         )
@@ -64,6 +67,7 @@ fun LenderBookingsRoute(
 fun LenderBookingsScreen(
     bookings: List<Booking>,
     onConfirm: (String) -> Unit,
+    onOpenBooking: (String) -> Unit,
     onBack: () -> Unit,
     onRetry: () -> Unit,
     modifier: Modifier = Modifier,
@@ -88,6 +92,7 @@ fun LenderBookingsScreen(
                     booking.status.name,
                 ),
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.clickable { onOpenBooking(booking.id) },
             )
             MoneyText(money = booking.rentalTotal)
             if (booking.status == BookingStatus.PENDING) {

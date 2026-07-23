@@ -37,6 +37,7 @@ class BorrowerBookingsScreenTest {
             NeighborToolShareTheme {
                 BorrowerBookingsScreen(
                     bookings = listOf(booking),
+                    onOpenBooking = {},
                     onBack = {},
                     onRetry = {},
                 )

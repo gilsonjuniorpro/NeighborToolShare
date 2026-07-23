@@ -31,6 +31,9 @@ import com.neighbortoolshare.feature.discovery.ItemDetailRoute as ItemDetailScre
 import com.neighbortoolshare.feature.booking.BookingRequestRoute as BookingRequestScreenRoute
 import com.neighbortoolshare.feature.booking.BorrowerBookingsRoute as BorrowerBookingsScreenRoute
 import com.neighbortoolshare.feature.booking.LenderBookingsRoute as LenderBookingsScreenRoute
+import com.neighbortoolshare.feature.booking.BookingDetailRoute as BookingDetailScreenRoute
+import com.neighbortoolshare.feature.checklist.PickupChecklistRoute as PickupChecklistScreenRoute
+import com.neighbortoolshare.feature.checklist.ReturnChecklistRoute as ReturnChecklistScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -213,13 +216,30 @@ fun NeighborToolShareNavHost(
             BorrowerBookingsScreenRoute(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
+                onOpenBooking = { id -> navController.navigate(BookingDetailRoute(id)) },
             )
         }
         composable<LenderBookingsRoute> {
             LenderBookingsScreenRoute(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
+                onOpenBooking = { id -> navController.navigate(BookingDetailRoute(id)) },
             )
+        }
+        composable<BookingDetailRoute> {
+            BookingDetailScreenRoute(
+                onBack = { navController.popBackStack() },
+                onOpenPickup = { id -> navController.navigate(PickupChecklistRoute(id)) },
+                onOpenReturn = { id -> navController.navigate(ReturnChecklistRoute(id)) },
+                onOpenDeposit = { id -> navController.navigate(DepositReleaseRoute(id)) },
+                onOpenDispute = { id -> navController.navigate(OpenDisputeRoute(id)) },
+            )
+        }
+        composable<PickupChecklistRoute> {
+            PickupChecklistScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<ReturnChecklistRoute> {
+            ReturnChecklistScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })
