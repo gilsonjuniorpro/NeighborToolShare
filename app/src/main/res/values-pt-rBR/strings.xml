@@ -172,4 +172,8 @@
     <string name="booking_detail_open_return">Abrir checklist de devolução</string>
     <string name="booking_detail_open_deposit">Liberar depósito</string>
     <string name="booking_detail_open_dispute">Abrir disputa</string>
+    <string name="deposit_release_title">Liberação de depósito</string>
+    <string name="deposit_release_loading">Carregando depósito</string>
+    <string name="deposit_release_status">Status da retenção: %1$s</string>
+    <string name="deposit_release_action">Liberar depósito</string>
 </resources>

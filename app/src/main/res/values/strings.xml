@@ -172,4 +172,8 @@
     <string name="booking_detail_open_return">Open return checklist</string>
     <string name="booking_detail_open_deposit">Release deposit</string>
     <string name="booking_detail_open_dispute">Open dispute</string>
+    <string name="deposit_release_title">Deposit release</string>
+    <string name="deposit_release_loading">Loading deposit hold</string>
+    <string name="deposit_release_status">Hold status: %1$s</string>
+    <string name="deposit_release_action">Release deposit</string>
 </resources>

@@ -172,4 +172,8 @@
     <string name="booking_detail_open_return">Ouvrir la checklist de retour</string>
     <string name="booking_detail_open_deposit">Libérer la caution</string>
     <string name="booking_detail_open_dispute">Ouvrir un litige</string>
+    <string name="deposit_release_title">Libération de caution</string>
+    <string name="deposit_release_loading">Chargement de la caution</string>
+    <string name="deposit_release_status">Statut de la retenue : %1$s</string>
+    <string name="deposit_release_action">Libérer la caution</string>
 </resources>
