@@ -12,4 +12,5 @@ interface DisputeRepository {
     suspend fun open(request: OpenDisputeRequest): AppResult<Dispute>
     suspend fun getByBooking(bookingId: String): AppResult<Dispute>
     suspend fun transition(disputeId: String, to: DisputeStatus): AppResult<Dispute>
+    suspend fun listOpen(): AppResult<List<Dispute>>
 }
