@@ -75,6 +75,12 @@ data class DepositReleaseRoute(val bookingId: String)
 data class OpenDisputeRoute(val bookingId: String)
 
 @Serializable
+data object AdminDisputeQueueRoute
+
+@Serializable
+data object WalletRoute
+
+@Serializable
 data object InventoryRoute
 
 @Serializable

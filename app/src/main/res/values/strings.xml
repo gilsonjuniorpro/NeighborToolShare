@@ -181,4 +181,12 @@
     <string name="open_dispute_submit">Submit dispute</string>
     <string name="open_dispute_success_title">Dispute opened</string>
     <string name="open_dispute_success_supporting">Operations will review the evidence package.</string>
+    <string name="admin_disputes_open">Dispute queue</string>
+    <string name="admin_disputes_title">Dispute queue</string>
+    <string name="admin_disputes_loading">Loading disputes</string>
+    <string name="admin_disputes_empty_title">No open disputes</string>
+    <string name="admin_disputes_empty_supporting">New disputes from bookings will appear here.</string>
+    <string name="admin_disputes_decide">Mark decided</string>
+    <string name="admin_disputes_row">%1$s · %2$s</string>
+    <string name="wallet_open">Wallet</string>
 </resources>

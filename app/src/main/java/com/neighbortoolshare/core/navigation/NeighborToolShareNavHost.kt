@@ -36,6 +36,7 @@ import com.neighbortoolshare.feature.checklist.PickupChecklistRoute as PickupChe
 import com.neighbortoolshare.feature.checklist.ReturnChecklistRoute as ReturnChecklistScreenRoute
 import com.neighbortoolshare.feature.escrow.DepositReleaseRoute as DepositReleaseScreenRoute
 import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScreenRoute
+import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDisputeQueueScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -123,6 +124,7 @@ fun NeighborToolShareNavHost(
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
                 onOpenItemEditor = null,
+                onOpenDisputes = { navController.navigate(AdminDisputeQueueRoute) },
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -248,6 +250,9 @@ fun NeighborToolShareNavHost(
         }
         composable<OpenDisputeRoute> {
             OpenDisputeScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<AdminDisputeQueueRoute> {
+            AdminDisputeQueueScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })

@@ -181,4 +181,12 @@
     <string name="open_dispute_submit">Enviar disputa</string>
     <string name="open_dispute_success_title">Disputa abierta</string>
     <string name="open_dispute_success_supporting">Operaciones revisará el paquete de evidencia.</string>
+    <string name="admin_disputes_open">Cola de disputas</string>
+    <string name="admin_disputes_title">Cola de disputas</string>
+    <string name="admin_disputes_loading">Cargando disputas</string>
+    <string name="admin_disputes_empty_title">No hay disputas abiertas</string>
+    <string name="admin_disputes_empty_supporting">Las nuevas disputas de reservas aparecerán aquí.</string>
+    <string name="admin_disputes_decide">Marcar como decidida</string>
+    <string name="admin_disputes_row">%1$s · %2$s</string>
+    <string name="wallet_open">Billetera</string>
 </resources>

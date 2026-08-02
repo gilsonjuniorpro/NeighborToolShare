@@ -181,4 +181,12 @@
     <string name="open_dispute_submit">Envoyer le litige</string>
     <string name="open_dispute_success_title">Litige ouvert</string>
     <string name="open_dispute_success_supporting">Les opérations examineront le dossier de preuves.</string>
+    <string name="admin_disputes_open">File de litiges</string>
+    <string name="admin_disputes_title">File de litiges</string>
+    <string name="admin_disputes_loading">Chargement des litiges</string>
+    <string name="admin_disputes_empty_title">Aucun litige ouvert</string>
+    <string name="admin_disputes_empty_supporting">Les nouveaux litiges de réservation apparaîtront ici.</string>
+    <string name="admin_disputes_decide">Marquer comme décidé</string>
+    <string name="admin_disputes_row">%1$s · %2$s</string>
+    <string name="wallet_open">Portefeuille</string>
 </resources>
