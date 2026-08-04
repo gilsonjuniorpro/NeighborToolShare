@@ -37,6 +37,7 @@ import com.neighbortoolshare.feature.checklist.ReturnChecklistRoute as ReturnChe
 import com.neighbortoolshare.feature.escrow.DepositReleaseRoute as DepositReleaseScreenRoute
 import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScreenRoute
 import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDisputeQueueScreenRoute
+import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -112,6 +113,7 @@ fun NeighborToolShareNavHost(
                 onOpenInventory = { navController.navigate(InventoryRoute) },
                 onOpenItemEditor = { navController.navigate(ItemEditorRoute) },
                 onOpenBookings = { navController.navigate(LenderBookingsRoute) },
+                onOpenWallet = { navController.navigate(WalletRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -253,6 +255,12 @@ fun NeighborToolShareNavHost(
         }
         composable<AdminDisputeQueueRoute> {
             AdminDisputeQueueScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<WalletRoute> {
+            WalletScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
+            )
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })

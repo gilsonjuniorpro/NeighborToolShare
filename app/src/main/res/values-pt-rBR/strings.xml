@@ -189,4 +189,10 @@
     <string name="admin_disputes_decide">Marcar como decidida</string>
     <string name="admin_disputes_row">%1$s · %2$s</string>
     <string name="wallet_open">Carteira</string>
+    <string name="wallet_title">Carteira do locador</string>
+    <string name="wallet_loading">Carregando carteira</string>
+    <string name="wallet_available">Disponível</string>
+    <string name="wallet_pending">Saque pendente</string>
+    <string name="wallet_request_payout">Solicitar saque do saldo disponível</string>
+    <string name="wallet_signed_out">Entre como locador para ver os saldos da carteira.</string>
 </resources>

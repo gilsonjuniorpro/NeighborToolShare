@@ -189,4 +189,10 @@
     <string name="admin_disputes_decide">Marquer comme décidé</string>
     <string name="admin_disputes_row">%1$s · %2$s</string>
     <string name="wallet_open">Portefeuille</string>
+    <string name="wallet_title">Portefeuille du prêteur</string>
+    <string name="wallet_loading">Chargement du portefeuille</string>
+    <string name="wallet_available">Disponible</string>
+    <string name="wallet_pending">Paiement en attente</string>
+    <string name="wallet_request_payout">Demander le paiement du solde disponible</string>
+    <string name="wallet_signed_out">Connectez-vous en tant que prêteur pour voir les soldes.</string>
 </resources>
