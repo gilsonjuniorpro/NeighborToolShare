@@ -38,6 +38,7 @@ import com.neighbortoolshare.feature.escrow.DepositReleaseRoute as DepositReleas
 import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScreenRoute
 import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDisputeQueueScreenRoute
 import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
+import com.neighbortoolshare.feature.chat.ChatRoute as ChatScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -239,6 +240,7 @@ fun NeighborToolShareNavHost(
                 onOpenReturn = { id -> navController.navigate(ReturnChecklistRoute(id)) },
                 onOpenDeposit = { id -> navController.navigate(DepositReleaseRoute(id)) },
                 onOpenDispute = { id -> navController.navigate(OpenDisputeRoute(id)) },
+                onOpenChat = { id -> navController.navigate(ChatRoute(id)) },
             )
         }
         composable<PickupChecklistRoute> {
@@ -261,6 +263,9 @@ fun NeighborToolShareNavHost(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
             )
+        }
+        composable<ChatRoute> {
+            ChatScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })
