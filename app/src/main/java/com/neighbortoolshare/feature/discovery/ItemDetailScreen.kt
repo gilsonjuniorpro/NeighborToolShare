@@ -37,6 +37,8 @@ fun ItemDetailRoute(
             item = state.content.item,
             isFavorite = state.content.isFavorite,
             onToggleFavorite = viewModel::toggleFavorite,
+            onNotifyWhenAvailable = viewModel::notifyWhenAvailable,
+            notifyMessage = state.content.notifyMessage,
             onBack = onBack,
             onRequestBooking = { onRequestBooking(state.content.item.id) },
         )
@@ -48,6 +50,8 @@ fun ItemDetailScreen(
     item: ToolItemSummary,
     isFavorite: Boolean,
     onToggleFavorite: () -> Unit,
+    onNotifyWhenAvailable: () -> Unit,
+    notifyMessage: String?,
     onBack: () -> Unit,
     onRequestBooking: () -> Unit,
     modifier: Modifier = Modifier,
@@ -78,6 +82,15 @@ fun ItemDetailScreen(
             ),
             onClick = onToggleFavorite,
         )
+        PrimaryButton(
+            text = stringResource(R.string.item_detail_notify),
+            onClick = onNotifyWhenAvailable,
+        )
+        if (notifyMessage == "saved") {
+            Text(text = stringResource(R.string.item_detail_notify_saved))
+        } else if (notifyMessage != null) {
+            Text(text = notifyMessage, color = MaterialTheme.colorScheme.error)
+        }
         PrimaryButton(
             text = stringResource(R.string.item_detail_request_booking),
             onClick = onRequestBooking,

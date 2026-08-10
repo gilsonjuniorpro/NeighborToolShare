@@ -33,6 +33,8 @@ class ItemDetailScreenTest {
                     item = item,
                     isFavorite = false,
                     onToggleFavorite = {},
+                    onNotifyWhenAvailable = {},
+                    notifyMessage = null,
                     onBack = {},
                     onRequestBooking = {},
                 )

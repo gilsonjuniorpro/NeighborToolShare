@@ -201,4 +201,6 @@
     <string name="chat_input_label">Message</string>
     <string name="chat_send">Send</string>
     <string name="booking_detail_open_chat">Open chat</string>
+    <string name="item_detail_notify">Notify when available</string>
+    <string name="item_detail_notify_saved">Availability alert saved</string>
 </resources>
