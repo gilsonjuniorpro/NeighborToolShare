@@ -34,6 +34,9 @@ class InventoryScreenTest {
                     items = listOf(item),
                     dailyPrice = { Money.usd(it.dailyPriceMinor) },
                     deposit = { Money.usd(it.depositMinor) },
+                    onPause = {},
+                    onArchive = {},
+                    onPublish = {},
                     onBack = {},
                     onRetry = {},
                 )

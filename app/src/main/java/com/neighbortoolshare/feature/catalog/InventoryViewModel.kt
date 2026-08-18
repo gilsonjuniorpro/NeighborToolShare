@@ -3,6 +3,7 @@ package com.neighbortoolshare.feature.catalog
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.neighbortoolshare.core.catalog.domain.CatalogRepository
+import com.neighbortoolshare.core.catalog.domain.ItemStatus
 import com.neighbortoolshare.core.catalog.domain.ToolItemSummary
 import com.neighbortoolshare.core.money.Money
 import com.neighbortoolshare.core.result.AppResult
@@ -51,6 +52,17 @@ class InventoryViewModel @Inject constructor(
 
     fun dailyPrice(item: ToolItemSummary): Money =
         Money(amountMinor = item.dailyPriceMinor, currencyCode = item.currencyCode)
+
+    fun pauseItem(itemId: String) = setStatus(itemId, ItemStatus.PAUSED)
+    fun archiveItem(itemId: String) = setStatus(itemId, ItemStatus.ARCHIVED)
+    fun publishItem(itemId: String) = setStatus(itemId, ItemStatus.PUBLISHED)
+
+    private fun setStatus(itemId: String, status: ItemStatus) {
+        viewModelScope.launch {
+            catalogRepository.setItemStatus(itemId, status)
+            refresh()
+        }
+    }
 
     fun deposit(item: ToolItemSummary): Money =
         Money(amountMinor = item.depositMinor, currencyCode = item.currencyCode)
