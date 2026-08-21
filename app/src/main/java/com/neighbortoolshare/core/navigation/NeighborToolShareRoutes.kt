@@ -84,6 +84,9 @@ data object WalletRoute
 data class ChatRoute(val bookingId: String)
 
 @Serializable
+data object DemoOpsRoute
+
+@Serializable
 data object InventoryRoute
 
 @Serializable

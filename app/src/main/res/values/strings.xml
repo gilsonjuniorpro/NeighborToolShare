@@ -206,4 +206,7 @@
     <string name="inventory_pause">Pause listing</string>
     <string name="inventory_archive">Archive listing</string>
     <string name="inventory_publish">Publish listing</string>
+    <string name="demo_ops_open">Demo scenarios</string>
+    <string name="demo_ops_title">Demo scenarios</string>
+    <string name="demo_ops_hint">Selected scenario coaching tip appears below.</string>
 </resources>

@@ -1,0 +1,56 @@
+package com.neighbortoolshare.feature.demoops
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.neighbortoolshare.R
+import com.neighbortoolshare.core.demo.domain.DemoScenario
+import com.neighbortoolshare.core.demo.domain.DemoScenarioApplier
+import com.neighbortoolshare.core.ui.PrimaryButton
+
+@Composable
+fun DemoOpsScreen(
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var selected by rememberSaveable { mutableStateOf(DemoScenario.HAPPY_PATH.name) }
+    val scenario = DemoScenario.valueOf(selected)
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(24.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(
+            text = stringResource(R.string.demo_ops_title),
+            style = MaterialTheme.typography.headlineMedium,
+            color = MaterialTheme.colorScheme.primary,
+        )
+        Text(text = stringResource(R.string.demo_ops_hint))
+        DemoScenario.entries.forEach { option ->
+            PrimaryButton(
+                text = option.name,
+                onClick = { selected = option.name },
+            )
+        }
+        Text(
+            text = DemoScenarioApplier.operatorHint(scenario),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)
+    }
+}

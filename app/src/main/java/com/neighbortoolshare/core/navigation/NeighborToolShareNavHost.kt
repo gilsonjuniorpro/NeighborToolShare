@@ -39,6 +39,7 @@ import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScr
 import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDisputeQueueScreenRoute
 import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
 import com.neighbortoolshare.feature.chat.ChatRoute as ChatScreenRoute
+import com.neighbortoolshare.feature.demoops.DemoOpsScreen
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -128,6 +129,7 @@ fun NeighborToolShareNavHost(
                 onOpenInventory = null,
                 onOpenItemEditor = null,
                 onOpenDisputes = { navController.navigate(AdminDisputeQueueRoute) },
+                onOpenDemoOps = { navController.navigate(DemoOpsRoute) },
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -266,6 +268,9 @@ fun NeighborToolShareNavHost(
         }
         composable<ChatRoute> {
             ChatScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<DemoOpsRoute> {
+            DemoOpsScreen(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })

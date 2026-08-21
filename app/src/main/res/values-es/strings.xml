@@ -206,4 +206,7 @@
     <string name="inventory_pause">Pausar anuncio</string>
     <string name="inventory_archive">Archivar anuncio</string>
     <string name="inventory_publish">Publicar anuncio</string>
+    <string name="demo_ops_open">Escenarios de demo</string>
+    <string name="demo_ops_title">Escenarios de demo</string>
+    <string name="demo_ops_hint">La tip del escenario seleccionado aparece abajo.</string>
 </resources>
