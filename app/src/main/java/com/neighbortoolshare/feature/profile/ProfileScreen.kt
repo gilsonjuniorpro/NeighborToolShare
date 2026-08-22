@@ -91,6 +91,15 @@ fun ProfileScreen(
             text = stringResource(R.string.profile_verification, uiState.verificationLabel),
             style = MaterialTheme.typography.bodyLarge,
         )
+        if (uiState.reputationLabel.isNotBlank()) {
+            val parts = uiState.reputationLabel.split("|")
+            val band = parts.getOrNull(0).orEmpty()
+            val score = parts.getOrNull(1)?.toDoubleOrNull() ?: 0.0
+            Text(
+                text = stringResource(R.string.profile_reputation, band, score),
+                style = MaterialTheme.typography.bodyLarge,
+            )
+        }
         OutlinedTextField(
             value = uiState.displayName,
             onValueChange = onDisplayNameChange,
