@@ -40,6 +40,7 @@ import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDis
 import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
 import com.neighbortoolshare.feature.chat.ChatRoute as ChatScreenRoute
 import com.neighbortoolshare.feature.demoops.DemoOpsScreen
+import com.neighbortoolshare.feature.notifications.NotificationInboxRoute as NotificationInboxScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -102,6 +103,7 @@ fun NeighborToolShareNavHost(
                 onOpenItemEditor = null,
                 onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
                 onOpenBookings = { navController.navigate(BorrowerBookingsRoute) },
+                onOpenNotifications = { navController.navigate(NotificationInboxRoute) },
             )
         }
         composable<LenderHubRoute> {
@@ -116,6 +118,7 @@ fun NeighborToolShareNavHost(
                 onOpenItemEditor = { navController.navigate(ItemEditorRoute) },
                 onOpenBookings = { navController.navigate(LenderBookingsRoute) },
                 onOpenWallet = { navController.navigate(WalletRoute) },
+                onOpenNotifications = { navController.navigate(NotificationInboxRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -130,6 +133,7 @@ fun NeighborToolShareNavHost(
                 onOpenItemEditor = null,
                 onOpenDisputes = { navController.navigate(AdminDisputeQueueRoute) },
                 onOpenDemoOps = { navController.navigate(DemoOpsRoute) },
+                onOpenNotifications = { navController.navigate(NotificationInboxRoute) },
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -143,6 +147,7 @@ fun NeighborToolShareNavHost(
                 onOpenInventory = null,
                 onOpenItemEditor = null,
                 onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
+                onOpenNotifications = { navController.navigate(NotificationInboxRoute) },
             )
         }
         composable<SignInRoute> {
@@ -271,6 +276,12 @@ fun NeighborToolShareNavHost(
         }
         composable<DemoOpsRoute> {
             DemoOpsScreen(onBack = { navController.popBackStack() })
+        }
+        composable<NotificationInboxRoute> {
+            NotificationInboxScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
+            )
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })

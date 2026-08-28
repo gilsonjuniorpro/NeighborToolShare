@@ -210,4 +210,11 @@
     <string name="demo_ops_title">Cenários de demo</string>
     <string name="demo_ops_hint">A dica do cenário selecionado aparece abaixo.</string>
     <string name="profile_reputation">Reputação: %1$s (%2$.1f)</string>
+    <string name="notifications_open">Notificações</string>
+    <string name="notifications_title">Notificações</string>
+    <string name="notifications_loading">Carregando notificações</string>
+    <string name="notifications_empty_title">Caixa vazia</string>
+    <string name="notifications_empty_supporting">Alertas de reserva e depósito aparecerão aqui.</string>
+    <string name="notifications_mark_read">Marcar como lida</string>
+    <string name="notifications_signed_out">Entre para ver sua caixa de notificações.</string>
 </resources>

@@ -210,4 +210,11 @@
     <string name="demo_ops_title">Scénarios de démo</string>
     <string name="demo_ops_hint">L’astuce du scénario sélectionné apparaît ci-dessous.</string>
     <string name="profile_reputation">Réputation : %1$s (%2$.1f)</string>
+    <string name="notifications_open">Notifications</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_loading">Chargement des notifications</string>
+    <string name="notifications_empty_title">Boîte vide</string>
+    <string name="notifications_empty_supporting">Les alertes de réservation et de caution apparaîtront ici.</string>
+    <string name="notifications_mark_read">Marquer comme lu</string>
+    <string name="notifications_signed_out">Connectez-vous pour voir votre boîte de notifications.</string>
 </resources>

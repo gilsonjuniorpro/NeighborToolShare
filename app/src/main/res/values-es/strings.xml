@@ -210,4 +210,11 @@
     <string name="demo_ops_title">Escenarios de demo</string>
     <string name="demo_ops_hint">La tip del escenario seleccionado aparece abajo.</string>
     <string name="profile_reputation">Reputación: %1$s (%2$.1f)</string>
+    <string name="notifications_open">Notificaciones</string>
+    <string name="notifications_title">Notificaciones</string>
+    <string name="notifications_loading">Cargando notificaciones</string>
+    <string name="notifications_empty_title">Bandeja vacía</string>
+    <string name="notifications_empty_supporting">Las alertas de reserva y depósito aparecerán aquí.</string>
+    <string name="notifications_mark_read">Marcar como leída</string>
+    <string name="notifications_signed_out">Inicia sesión para ver tu bandeja de notificaciones.</string>
 </resources>
