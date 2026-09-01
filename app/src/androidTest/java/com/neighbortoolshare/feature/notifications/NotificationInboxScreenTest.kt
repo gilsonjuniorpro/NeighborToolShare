@@ -39,6 +39,6 @@ class NotificationInboxScreenTest {
             }
         }
         composeRule.onNodeWithText("Notifications").assertIsDisplayed()
-        composeRule.onNodeWithText("Mark as read").assertIsDisplayed()
+        composeRule.onNodeWithText("Mark read").assertIsDisplayed()
     }
 }
