@@ -40,6 +40,6 @@ class AdminDisputeQueueScreenTest {
             }
         }
         composeRule.onNodeWithText("Dispute queue").assertIsDisplayed()
-        composeRule.onNodeWithText("Decide").assertIsDisplayed()
+        composeRule.onNodeWithText("Mark decided").assertIsDisplayed()
     }
 }
