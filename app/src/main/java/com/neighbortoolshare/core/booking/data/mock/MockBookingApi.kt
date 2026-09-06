@@ -5,6 +5,8 @@ import com.neighbortoolshare.core.booking.domain.BookingRepository
 import com.neighbortoolshare.core.booking.domain.BookingStatus
 import com.neighbortoolshare.core.booking.domain.BookingTransitions
 import com.neighbortoolshare.core.booking.domain.CreateBookingRequest
+import com.neighbortoolshare.core.booking.domain.ExtendBookingRequest
+import com.neighbortoolshare.core.booking.domain.ExtendBookingRules
 import com.neighbortoolshare.core.catalog.domain.PlatformFeeCalculator
 import com.neighbortoolshare.core.demo.DemoNetworkSimulator
 import com.neighbortoolshare.core.demo.IdGenerator
@@ -79,6 +81,19 @@ class MockBookingApi @Inject constructor(
         return simulator.run {
             val updated = existing.copy(status = to)
             bookings = bookings.map { if (it.id == bookingId) updated else it }
+            updated
+        }
+    }
+
+    override suspend fun extendBooking(request: ExtendBookingRequest): AppResult<Booking> {
+        val existing = bookings.firstOrNull { it.id == request.bookingId }
+            ?: return AppResult.failure(AppError.NotFound(resourceId = request.bookingId))
+        if (!ExtendBookingRules.canRequest(existing, request.newEndAt, request.requesterUserId)) {
+            return AppResult.failure(AppError.Validation(message = "Cannot extend booking", field = "newEndAt"))
+        }
+        return simulator.run {
+            val updated = existing.copy(endAt = request.newEndAt)
+            bookings = bookings.map { if (it.id == request.bookingId) updated else it }
             updated
         }
     }
