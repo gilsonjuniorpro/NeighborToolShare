@@ -217,4 +217,11 @@
     <string name="notifications_empty_supporting">Les alertes de réservation et de caution apparaîtront ici.</string>
     <string name="notifications_mark_read">Marquer comme lu</string>
     <string name="notifications_signed_out">Connectez-vous pour voir votre boîte de notifications.</string>
+    <string name="active_loan_title">Prêt en cours</string>
+    <string name="active_loan_loading">Chargement du prêt en cours</string>
+    <string name="active_loan_overdue">Ce prêt est en retard. Rendez l’outil ou demandez une prolongation.</string>
+    <string name="active_loan_hours_left">%1$d heures restantes</string>
+    <string name="active_loan_extend">Prolonger d’un jour</string>
+    <string name="active_loan_extend_success">Prolongation enregistrée</string>
+    <string name="booking_detail_open_active_loan">Prêt en cours</string>
 </resources>
