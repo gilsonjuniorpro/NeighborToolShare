@@ -31,6 +31,7 @@ import com.neighbortoolshare.feature.discovery.ItemDetailRoute as ItemDetailScre
 import com.neighbortoolshare.feature.booking.BookingRequestRoute as BookingRequestScreenRoute
 import com.neighbortoolshare.feature.booking.BorrowerBookingsRoute as BorrowerBookingsScreenRoute
 import com.neighbortoolshare.feature.booking.LenderBookingsRoute as LenderBookingsScreenRoute
+import com.neighbortoolshare.feature.booking.ActiveLoanRoute as ActiveLoanScreenRoute
 import com.neighbortoolshare.feature.booking.BookingDetailRoute as BookingDetailScreenRoute
 import com.neighbortoolshare.feature.checklist.PickupChecklistRoute as PickupChecklistScreenRoute
 import com.neighbortoolshare.feature.checklist.ReturnChecklistRoute as ReturnChecklistScreenRoute
@@ -248,6 +249,7 @@ fun NeighborToolShareNavHost(
                 onOpenDeposit = { id -> navController.navigate(DepositReleaseRoute(id)) },
                 onOpenDispute = { id -> navController.navigate(OpenDisputeRoute(id)) },
                 onOpenChat = { id -> navController.navigate(ChatRoute(id)) },
+                onOpenActiveLoan = { id -> navController.navigate(ActiveLoanRoute(id)) },
             )
         }
         composable<PickupChecklistRoute> {
@@ -273,6 +275,9 @@ fun NeighborToolShareNavHost(
         }
         composable<ChatRoute> {
             ChatScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<ActiveLoanRoute> {
+            ActiveLoanScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<DemoOpsRoute> {
             DemoOpsScreen(onBack = { navController.popBackStack() })
