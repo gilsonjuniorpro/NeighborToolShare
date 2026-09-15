@@ -24,7 +24,7 @@
     <string name="hub_admin_title">Admin / opérations</string>
     <string name="hub_admin_supporting">À venir : file de litiges, revue des preuves et décisions de dépôt.</string>
     <string name="hub_neighborhood_title">Quartier / confiance</string>
-    <string name="hub_neighborhood_supporting">À venir : statut de vérification, bandes de réputation et groupes d\'immeuble.</string>
+    <string name="hub_neighborhood_supporting">Parcourez les cercles de confiance locaux, les bandes de réputation et les voisins vérifiés.</string>
     <string name="action_back">Retour</string>
     <string name="auth_sign_in_cta">Se connecter</string>
     <string name="auth_sign_out">Se déconnecter</string>
@@ -224,4 +224,10 @@
     <string name="active_loan_extend">Prolonger d’un jour</string>
     <string name="active_loan_extend_success">Prolongation enregistrée</string>
     <string name="booking_detail_open_active_loan">Prêt en cours</string>
+    <string name="neighborhood_groups_title">Groupes de quartier</string>
+    <string name="neighborhood_groups_loading">Chargement des groupes</string>
+    <string name="neighborhood_groups_empty_title">Aucun groupe pour le moment</string>
+    <string name="neighborhood_groups_empty_supporting">Restaurez les données de démo pour peupler les cercles de confiance.</string>
+    <string name="neighborhood_groups_meta">%1$s · %2$d membres</string>
+    <string name="neighborhood_groups_open">Groupes de quartier</string>
 </resources>

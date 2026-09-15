@@ -24,7 +24,7 @@
     <string name="hub_admin_title">Admin / operations</string>
     <string name="hub_admin_supporting">Coming next: dispute queue, evidence review, and deposit decisions.</string>
     <string name="hub_neighborhood_title">Neighborhood / trust</string>
-    <string name="hub_neighborhood_supporting">Coming next: verification status, reputation bands, and building groups.</string>
+    <string name="hub_neighborhood_supporting">Browse local trust circles, reputation bands, and verified neighbors.</string>
     <string name="action_back">Back</string>
     <string name="auth_sign_in_cta">Sign in</string>
     <string name="auth_sign_out">Sign out</string>
@@ -224,4 +224,10 @@
     <string name="active_loan_extend">Extend by 1 day</string>
     <string name="active_loan_extend_success">Extension saved</string>
     <string name="booking_detail_open_active_loan">Active loan</string>
+    <string name="neighborhood_groups_title">Neighborhood groups</string>
+    <string name="neighborhood_groups_loading">Loading groups</string>
+    <string name="neighborhood_groups_empty_title">No groups yet</string>
+    <string name="neighborhood_groups_empty_supporting">Restore demo data to seed local trust circles.</string>
+    <string name="neighborhood_groups_meta">%1$s · %2$d members</string>
+    <string name="neighborhood_groups_open">Neighborhood groups</string>
 </resources>
