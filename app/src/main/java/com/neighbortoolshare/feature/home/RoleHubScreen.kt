@@ -33,6 +33,7 @@ fun RoleHubRoute(
     onOpenWallet: (() -> Unit)? = null,
     onOpenDemoOps: (() -> Unit)? = null,
     onOpenNotifications: (() -> Unit)? = null,
+    onOpenNeighborhoodGroups: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
@@ -54,6 +55,7 @@ fun RoleHubRoute(
         onOpenWallet = onOpenWallet,
         onOpenDemoOps = onOpenDemoOps,
         onOpenNotifications = onOpenNotifications,
+        onOpenNeighborhoodGroups = onOpenNeighborhoodGroups,
         modifier = modifier,
     )
 }
@@ -76,6 +78,7 @@ fun RoleHubScreen(
     onOpenWallet: (() -> Unit)? = null,
     onOpenDemoOps: (() -> Unit)? = null,
     onOpenNotifications: (() -> Unit)? = null,
+    onOpenNeighborhoodGroups: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {

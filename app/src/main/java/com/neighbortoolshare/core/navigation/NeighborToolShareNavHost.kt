@@ -41,6 +41,7 @@ import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDis
 import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
 import com.neighbortoolshare.feature.chat.ChatRoute as ChatScreenRoute
 import com.neighbortoolshare.feature.demoops.DemoOpsScreen
+import com.neighbortoolshare.feature.neighborhood.NeighborhoodGroupsRoute as NeighborhoodGroupsScreenRoute
 import com.neighbortoolshare.feature.notifications.NotificationInboxRoute as NotificationInboxScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
@@ -149,6 +150,7 @@ fun NeighborToolShareNavHost(
                 onOpenItemEditor = null,
                 onOpenDiscovery = { navController.navigate(DiscoveryHomeRoute) },
                 onOpenNotifications = { navController.navigate(NotificationInboxRoute) },
+                onOpenNeighborhoodGroups = { navController.navigate(NeighborhoodGroupsRoute) },
             )
         }
         composable<SignInRoute> {
@@ -287,6 +289,9 @@ fun NeighborToolShareNavHost(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
             )
+        }
+        composable<NeighborhoodGroupsRoute> {
+            NeighborhoodGroupsScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })
