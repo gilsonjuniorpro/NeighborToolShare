@@ -17,6 +17,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.neighbortoolshare.R
+import com.neighbortoolshare.core.demo.DemoApiConfig
+import com.neighbortoolshare.core.demo.DemoNetworkSimulator
 import com.neighbortoolshare.core.demo.domain.DemoScenario
 import com.neighbortoolshare.core.demo.domain.DemoScenarioApplier
 import com.neighbortoolshare.core.ui.PrimaryButton
@@ -24,6 +26,8 @@ import com.neighbortoolshare.core.ui.PrimaryButton
 @Composable
 fun DemoOpsScreen(
     onBack: () -> Unit,
+    demoApiConfig: DemoApiConfig? = null,
+    demoNetworkSimulator: DemoNetworkSimulator? = null,
     modifier: Modifier = Modifier,
 ) {
     var selected by rememberSaveable { mutableStateOf(DemoScenario.HAPPY_PATH.name) }
@@ -51,6 +55,14 @@ fun DemoOpsScreen(
             text = DemoScenarioApplier.operatorHint(scenario),
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        if (demoApiConfig != null && demoNetworkSimulator != null) {
+            var latencyLabel by rememberSaveable { mutableStateOf(demoApiConfig.latencyMillis.toString()) }
+            Text(text = stringResource(R.string.demo_ops_latency, latencyLabel))
+            PrimaryButton(
+                text = stringResource(R.string.demo_ops_cycle_latency),
+                onClick = { latencyLabel = demoNetworkSimulator.cycleLatency().toString() },
+            )
+        }
         PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)
     }
 }
