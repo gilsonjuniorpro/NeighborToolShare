@@ -232,4 +232,6 @@
     <string name="neighborhood_groups_open">Neighborhood groups</string>
     <string name="demo_ops_latency">Mock latency: %1$s ms</string>
     <string name="demo_ops_cycle_latency">Cycle mock latency</string>
+    <string name="demo_ops_failure_off">Force network failure: off</string>
+    <string name="demo_ops_failure_on">Force network failure: on</string>
 </resources>
