@@ -234,4 +234,7 @@
     <string name="demo_ops_cycle_latency">Cycle mock latency</string>
     <string name="demo_ops_failure_off">Force network failure: off</string>
     <string name="demo_ops_failure_on">Force network failure: on</string>
+    <string name="availability_calendar_title">Availability</string>
+    <string name="availability_calendar_item">Item: %1$s</string>
+    <string name="availability_calendar_days">Open days: %1$s</string>
 </resources>

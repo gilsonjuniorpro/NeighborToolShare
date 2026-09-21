@@ -234,4 +234,7 @@
     <string name="demo_ops_cycle_latency">Alternar latência mock</string>
     <string name="demo_ops_failure_off">Forçar falha de rede: off</string>
     <string name="demo_ops_failure_on">Forçar falha de rede: on</string>
+    <string name="availability_calendar_title">Disponibilidade</string>
+    <string name="availability_calendar_item">Item: %1$s</string>
+    <string name="availability_calendar_days">Dias abertos: %1$s</string>
 </resources>
