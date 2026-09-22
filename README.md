@@ -13,10 +13,10 @@ Application ID: `com.neighbortoolshare`
 
 | Role | What you can do today |
 |------|------------------------|
-| **Borrower** | Switch into the borrower hub, sign in with demo OTP, edit profile/address/verification, discover nearby tools, search, open item detail, save favorites, request a booking, and review My bookings. |
-| **Lender** | Open inventory and the tool editor, review incoming booking requests, and confirm requests (deposit hold is authorized on confirm). |
-| **Admin / operations** | Enter the admin hub (dispute queue UI comes next). |
-| **Neighborhood / trust** | Enter the neighborhood hub for trust/reputation demos. |
+| **Borrower** | Sign in with demo OTP, discover/search tools, favorite items, request bookings, run pickup/return checklists, chat, open disputes, extend active loans, and read notifications. |
+| **Lender** | Manage inventory (pause/archive/publish), confirm bookings (deposit authorize), release deposits, and request wallet payouts. |
+| **Admin / operations** | Review the dispute queue, decide cases, and use Demo ops (scenarios, latency, forced failures). |
+| **Neighborhood / trust** | Browse neighborhood groups and reputation bands on profile. |
 
 Money is stored in **minor units** (default currency `USD` in seed data) with a separate rental charge and deposit hold.
 
@@ -130,14 +130,14 @@ Use **Choose a demo profile** to switch roles. **Restore demo data** reloads the
 | 4 | Booking | Done (request, lists, detail lifecycle, chat) |
 | 5 | Escrow / digital deposit | Done (authorize, release UI, auto-release policy) |
 | 6 | Pickup handoff + checklist | Done |
-| 7 | During loan | In progress (overdue detection, chat) |
+| 7 | During loan | Done (overdue, active loan extend, chat) |
 | 8 | Return checklist | Done |
-| 9 | Reputation & reviews | In progress (scores/bands on profile) |
-| 10 | Chat & notifications | Done (booking chat + notify CTA) |
+| 9 | Reputation & reviews | Done (scores/bands on profile) |
+| 10 | Chat & notifications | Done (booking chat, notify CTA, inbox) |
 | 11 | Wallet & payouts | Done (lender wallet + payout request) |
 | 12 | Disputes & admin | Done (open dispute + admin queue + demo ops) |
-| 13 | Neighborhood / community | Planned |
-| 14 | Demo ops, polish, quality | In progress (scenario switcher live) |
+| 13 | Neighborhood / community | Done (groups list) |
+| 14 | Demo ops, polish, quality | Done (scenarios, latency, failure knobs) |
 
 ---
 
