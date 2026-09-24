@@ -20,7 +20,7 @@
     <string name="hub_borrower_title">Expérience emprunteur</string>
     <string name="hub_borrower_supporting">Découvrez des outils à proximité, réservez un créneau, complétez dépôt + checklists et discutez avec les prêteurs.</string>
     <string name="hub_lender_title">Expérience prêteur</string>
-    <string name="hub_lender_supporting">À venir : publier des outils, gérer la disponibilité, accepter les demandes et libérer les dépôts.</string>
+    <string name="hub_lender_supporting">Publiez des outils, gérez la disponibilité, acceptez les demandes, libérez les dépôts et demandez des paiements.</string>
     <string name="hub_admin_title">Admin / opérations</string>
     <string name="hub_admin_supporting">À venir : file de litiges, revue des preuves et décisions de dépôt.</string>
     <string name="hub_neighborhood_title">Quartier / confiance</string>
