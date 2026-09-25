@@ -22,7 +22,7 @@
     <string name="hub_lender_title">Lender experience</string>
     <string name="hub_lender_supporting">Publish tools, manage availability, accept requests, release deposits, and request payouts.</string>
     <string name="hub_admin_title">Admin / operations</string>
-    <string name="hub_admin_supporting">Coming next: dispute queue, evidence review, and deposit decisions.</string>
+    <string name="hub_admin_supporting">Review the dispute queue, inspect evidence, decide deposit outcomes, and run demo scenarios.</string>
     <string name="hub_neighborhood_title">Neighborhood / trust</string>
     <string name="hub_neighborhood_supporting">Browse local trust circles, reputation bands, and verified neighbors.</string>
     <string name="action_back">Back</string>
