@@ -86,6 +86,16 @@ fun DemoOpsScreen(
                     failureOn = demoApiConfig.forceFailure
                 },
             )
+            var timeoutOn by rememberSaveable { mutableStateOf(demoApiConfig.forceTimeout) }
+            PrimaryButton(
+                text = stringResource(
+                    if (timeoutOn) R.string.demo_ops_timeout_on else R.string.demo_ops_timeout_off,
+                ),
+                onClick = {
+                    demoApiConfig.forceTimeout = !demoApiConfig.forceTimeout
+                    timeoutOn = demoApiConfig.forceTimeout
+                },
+            )
         }
         PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)
     }

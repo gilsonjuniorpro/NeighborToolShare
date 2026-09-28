@@ -237,4 +237,6 @@
     <string name="availability_calendar_title">Disponibilité</string>
     <string name="availability_calendar_item">Article : %1$s</string>
     <string name="availability_calendar_days">Jours ouverts : %1$s</string>
+    <string name="demo_ops_timeout_off">Forcer le délai d’attente réseau : off</string>
+    <string name="demo_ops_timeout_on">Forcer le délai d’attente réseau : on</string>
 </resources>
