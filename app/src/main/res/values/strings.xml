@@ -240,4 +240,5 @@
     <string name="demo_ops_timeout_off">Force network timeout: off</string>
     <string name="demo_ops_timeout_on">Force network timeout: on</string>
     <string name="demo_ops_reset_knobs">Reset network knobs</string>
+    <string name="deposit_retain_half_action">Retain half of deposit</string>
 </resources>

@@ -34,6 +34,7 @@ class DepositReleaseScreenTest {
                     busy = false,
                     errorMessage = null,
                     onRelease = {},
+                    onRetainHalf = {},
                     onBack = {},
                 )
             }

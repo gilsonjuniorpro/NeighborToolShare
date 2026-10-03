@@ -34,6 +34,7 @@ fun DepositReleaseRoute(
             busy = state.busy,
             errorMessage = state.errorMessage,
             onRelease = viewModel::release,
+            onRetainHalf = viewModel::retainHalf,
             onBack = onBack,
         )
     }
@@ -45,6 +46,7 @@ fun DepositReleaseScreen(
     busy: Boolean,
     errorMessage: String?,
     onRelease: () -> Unit,
+    onRetainHalf: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -63,6 +65,11 @@ fun DepositReleaseScreen(
         PrimaryButton(
             text = stringResource(R.string.deposit_release_action),
             onClick = onRelease,
+            enabled = !busy,
+        )
+        PrimaryButton(
+            text = stringResource(R.string.deposit_retain_half_action),
+            onClick = onRetainHalf,
             enabled = !busy,
         )
         PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)

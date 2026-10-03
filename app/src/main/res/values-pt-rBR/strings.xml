@@ -240,4 +240,5 @@
     <string name="demo_ops_timeout_off">Forçar timeout de rede: off</string>
     <string name="demo_ops_timeout_on">Forçar timeout de rede: on</string>
     <string name="demo_ops_reset_knobs">Redefinir controles de rede</string>
+    <string name="deposit_retain_half_action">Reter metade do depósito</string>
 </resources>
