@@ -242,4 +242,12 @@
     <string name="demo_ops_reset_knobs">Redefinir controles de rede</string>
     <string name="deposit_retain_half_action">Reter metade do depósito</string>
     <string name="admin_disputes_evidence">Evidência: %1$s</string>
+    <string name="category_drill">Furadeira</string>
+    <string name="category_ladder">Escada</string>
+    <string name="category_sewing_machine">Máquina de costura</string>
+    <string name="category_saw">Serra</string>
+    <string name="category_vacuum">Aspirador</string>
+    <string name="category_generator">Gerador</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_other">Outro</string>
 </resources>
