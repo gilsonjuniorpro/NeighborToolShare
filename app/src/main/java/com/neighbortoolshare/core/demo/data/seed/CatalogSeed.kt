@@ -75,5 +75,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-wash-01",
+            title = "Electric pressure washer",
+            category = "other",
+            neighborhoodLabel = "River Bend",
+            dailyPriceMinor = 3200,
+            depositMinor = 12000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
