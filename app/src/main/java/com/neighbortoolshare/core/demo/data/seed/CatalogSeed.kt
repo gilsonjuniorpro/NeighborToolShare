@@ -85,5 +85,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-hedge-01",
+            title = "Cordless hedge trimmer",
+            category = "other",
+            neighborhoodLabel = "Oak Street",
+            dailyPriceMinor = 1900,
+            depositMinor = 5500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
