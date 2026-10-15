@@ -105,5 +105,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-paint-01",
+            title = "HVLP paint sprayer",
+            category = "other",
+            neighborhoodLabel = "Greenwood Ave",
+            dailyPriceMinor = 2700,
+            depositMinor = 8000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
