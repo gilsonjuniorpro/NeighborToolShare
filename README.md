@@ -81,6 +81,8 @@ Regenerate with `python3 docs/capture_screenshots.py` (debug build installed on 
 
 No network account, maps API key, or payment credentials are required for the offline demo.
 
+Presentation path: see [`docs/DEMO_LOOP.md`](docs/DEMO_LOOP.md).
+
 Demo sign-in (OTP always `123456`):
 
 - `ava@neighbor.demo` — borrower
