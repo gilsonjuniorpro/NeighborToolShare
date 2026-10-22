@@ -103,6 +103,8 @@ checklists, escrow, disputes, wallet, chat, notifications, neighborhood groups, 
 Unit tests under `app/src/test/` cover money, booking/escrow transitions, overdue detection,
 reputation bands, checklists, wallet/chat/notification mocks, and demo scenario helpers.
 
+Locale parity: `python3 docs/check_string_parity.py`
+
 ---
 
 ## Architecture (high level)
