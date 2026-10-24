@@ -125,5 +125,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-sander-01",
+            title = "Floor sander",
+            category = "other",
+            neighborhoodLabel = "Hillside Trail",
+            dailyPriceMinor = 4800,
+            depositMinor = 20000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
