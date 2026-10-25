@@ -135,5 +135,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-wrench-01",
+            title = "Pipe wrench set",
+            category = "other",
+            neighborhoodLabel = "Oak Street",
+            dailyPriceMinor = 900,
+            depositMinor = 2500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
