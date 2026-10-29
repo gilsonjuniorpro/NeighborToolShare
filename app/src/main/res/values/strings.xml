@@ -252,4 +252,6 @@
     <string name="category_other">Other</string>
     <string name="lender_owner_detail_title">Owner controls</string>
     <string name="lender_owner_detail_status">Status: %1$s</string>
+    <string name="search_category_label">Category</string>
+    <string name="search_category_any">Any category</string>
 </resources>
