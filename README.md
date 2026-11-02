@@ -109,6 +109,9 @@ Locale parity: `python3 docs/check_string_parity.py`
 
 ## Architecture (high level)
 
+See also [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+
 ```
 Compose screen → ViewModel → repository contract → data source → Mock API
 ```
