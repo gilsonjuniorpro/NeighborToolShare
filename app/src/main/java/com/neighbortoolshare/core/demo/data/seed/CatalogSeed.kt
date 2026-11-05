@@ -175,5 +175,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-miter-01",
+            title = "Sliding miter saw",
+            category = "saw",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 4200,
+            depositMinor = 15000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
