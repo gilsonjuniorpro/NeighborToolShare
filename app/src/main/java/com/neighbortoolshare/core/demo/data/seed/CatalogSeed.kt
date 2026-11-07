@@ -195,5 +195,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-kneel-01",
+            title = "Thick kneeling pad",
+            category = "other",
+            neighborhoodLabel = "Greenwood Ave",
+            dailyPriceMinor = 400,
+            depositMinor = 1000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
