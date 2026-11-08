@@ -205,5 +205,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-torque-01",
+            title = "Digital torque wrench",
+            category = "other",
+            neighborhoodLabel = "Hillside Trail",
+            dailyPriceMinor = 2100,
+            depositMinor = 6000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
