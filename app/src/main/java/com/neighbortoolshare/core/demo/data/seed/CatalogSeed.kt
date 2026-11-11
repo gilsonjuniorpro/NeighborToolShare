@@ -215,5 +215,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-laser-01",
+            title = "Self-leveling laser",
+            category = "other",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 2400,
+            depositMinor = 7000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
