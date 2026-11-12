@@ -225,5 +225,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "Reciprocating-saw",
+            title = "tool-recipsaw-01",
+            category = "Reciprocating saw",
+            neighborhoodLabel = "saw",
+            dailyPriceMinor = Oak Street,
+            depositMinor = 2300,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
