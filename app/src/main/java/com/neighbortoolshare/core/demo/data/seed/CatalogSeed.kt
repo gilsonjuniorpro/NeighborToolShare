@@ -235,5 +235,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-stool-01",
+            title = "Folding step stool",
+            category = "ladder",
+            neighborhoodLabel = "Greenwood Ave",
+            dailyPriceMinor = 800,
+            depositMinor = 2000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
