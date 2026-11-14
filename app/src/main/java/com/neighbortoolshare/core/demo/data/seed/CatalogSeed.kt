@@ -245,5 +245,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-wetvac-01",
+            title = "Wet dry vacuum",
+            category = "vacuum",
+            neighborhoodLabel = "River Bend",
+            dailyPriceMinor = 1700,
+            depositMinor = 4000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
