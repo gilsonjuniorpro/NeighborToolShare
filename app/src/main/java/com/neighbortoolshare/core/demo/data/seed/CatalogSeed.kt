@@ -265,5 +265,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-rotary-01",
+            title = "Rotary tool kit",
+            category = "other",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 1200,
+            depositMinor = 3000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
