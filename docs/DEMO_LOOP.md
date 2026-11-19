@@ -11,3 +11,5 @@ Use this sequence on a debug build with restored demo data.
 7. Admin → Dispute queue → Mark decided; Demo scenarios → latency/failure knobs.
 8. Neighborhood → Neighborhood groups; Profile → reputation band.
 9. Lender wallet → Request payout; Notifications inbox → Mark read; Booking chat.
+
+Tip: Restore demo data first so the expanded catalog seed is loaded.
