@@ -102,4 +102,11 @@
     <string name="discovery_section_popular">Popular no bairro</string>
     <string name="discovery_item_meta">%1$s · %2$s</string>
     <string name="search_open">Buscar ferramentas</string>
+    <string name="search_title">Buscar ferramentas</string>
+    <string name="search_query_label">Do que você precisa?</string>
+    <string name="search_action">Buscar</string>
+    <string name="search_loading">Buscando ferramentas próximas</string>
+    <string name="search_empty_title">Nenhuma ferramenta correspondente</string>
+    <string name="search_empty_supporting">Tente outra palavra-chave ou limpe os filtros.</string>
+    <string name="search_idle_supporting">Busque furadeiras, escadas e mais no seu bairro.</string>
 </resources>

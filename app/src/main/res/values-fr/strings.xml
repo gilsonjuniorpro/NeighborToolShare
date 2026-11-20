@@ -102,4 +102,11 @@
     <string name="discovery_section_popular">Populaire dans le quartier</string>
     <string name="discovery_item_meta">%1$s · %2$s</string>
     <string name="search_open">Rechercher des outils</string>
+    <string name="search_title">Rechercher des outils</string>
+    <string name="search_query_label">De quoi avez-vous besoin ?</string>
+    <string name="search_action">Rechercher</string>
+    <string name="search_loading">Recherche d’outils à proximité</string>
+    <string name="search_empty_title">Aucun outil correspondant</string>
+    <string name="search_empty_supporting">Essayez un autre mot-clé ou effacez les filtres.</string>
+    <string name="search_idle_supporting">Recherchez perceuses, échelles et plus dans votre quartier.</string>
 </resources>
