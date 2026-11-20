@@ -40,7 +40,7 @@ import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScr
 import com.neighbortoolshare.feature.disputes.AdminDisputeQueueRoute as AdminDisputeQueueScreenRoute
 import com.neighbortoolshare.feature.wallet.WalletRoute as WalletScreenRoute
 import com.neighbortoolshare.feature.chat.ChatRoute as ChatScreenRoute
-import com.neighbortoolshare.feature.demoops.DemoOpsScreen
+import com.neighbortoolshare.feature.demoops.DemoOpsRoute as DemoOpsScreenRoute
 import com.neighbortoolshare.feature.neighborhood.NeighborhoodGroupsRoute as NeighborhoodGroupsScreenRoute
 import com.neighbortoolshare.feature.notifications.NotificationInboxRoute as NotificationInboxScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
@@ -282,7 +282,7 @@ fun NeighborToolShareNavHost(
             ActiveLoanScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<DemoOpsRoute> {
-            DemoOpsScreen(onBack = { navController.popBackStack() })
+            DemoOpsScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<NotificationInboxRoute> {
             NotificationInboxScreenRoute(

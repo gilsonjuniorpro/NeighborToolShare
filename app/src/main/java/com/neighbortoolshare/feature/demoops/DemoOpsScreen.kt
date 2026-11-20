@@ -13,6 +13,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -22,6 +23,19 @@ import com.neighbortoolshare.core.demo.DemoNetworkSimulator
 import com.neighbortoolshare.core.demo.domain.DemoScenario
 import com.neighbortoolshare.core.demo.domain.DemoScenarioApplier
 import com.neighbortoolshare.core.ui.PrimaryButton
+
+
+@Composable
+fun DemoOpsRoute(
+    onBack: () -> Unit,
+    viewModel: DemoOpsViewModel = hiltViewModel(),
+) {
+    DemoOpsScreen(
+        onBack = onBack,
+        demoApiConfig = viewModel.demoApiConfig,
+        demoNetworkSimulator = viewModel.demoNetworkSimulator,
+    )
+}
 
 @Composable
 fun DemoOpsScreen(
