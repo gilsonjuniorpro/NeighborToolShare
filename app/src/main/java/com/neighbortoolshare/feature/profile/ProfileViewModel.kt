@@ -5,6 +5,8 @@ import androidx.lifecycle.viewModelScope
 import com.neighbortoolshare.core.auth.domain.AuthRepository
 import com.neighbortoolshare.core.auth.domain.User
 import com.neighbortoolshare.core.profile.domain.ProfileRepository
+import com.neighbortoolshare.core.reputation.domain.ReputationBandResolver
+import com.neighbortoolshare.core.reputation.domain.ReputationRepository
 import com.neighbortoolshare.core.profile.domain.ProfileUpdate
 import com.neighbortoolshare.core.result.AppResult
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -23,6 +25,7 @@ data class ProfileUiState(
     val languageTag: String = "en",
     val searchRadiusKm: Int = 3,
     val verificationLabel: String = "",
+    val reputationLabel: String = "",
     val errorMessage: String? = null,
     val saved: Boolean = false,
     val requiresSignIn: Boolean = false,
@@ -32,6 +35,7 @@ data class ProfileUiState(
 class ProfileViewModel @Inject constructor(
     private val authRepository: AuthRepository,
     private val profileRepository: ProfileRepository,
+    private val reputationRepository: ReputationRepository,
 ) : ViewModel() {
     private val _uiState = MutableStateFlow(ProfileUiState())
     val uiState: StateFlow<ProfileUiState> = _uiState.asStateFlow()
@@ -42,7 +46,16 @@ class ProfileViewModel @Inject constructor(
                 if (user == null) {
                     _uiState.value = ProfileUiState(isLoading = false, requiresSignIn = true)
                 } else {
-                    _uiState.value = user.toUiState()
+                    val base = user.toUiState()
+                    when (val score = reputationRepository.getScore(user.id)) {
+                        is AppResult.Success -> {
+                            val band = ReputationBandResolver.resolve(score.value)
+                            _uiState.value = base.copy(
+                                reputationLabel = "${band.name}|${score.value.score}",
+                            )
+                        }
+                        is AppResult.Failure -> _uiState.value = base
+                    }
                 }
             }
         }

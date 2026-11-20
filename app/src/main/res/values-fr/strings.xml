@@ -209,4 +209,5 @@
     <string name="demo_ops_open">Scénarios de démo</string>
     <string name="demo_ops_title">Scénarios de démo</string>
     <string name="demo_ops_hint">L’astuce du scénario sélectionné apparaît ci-dessous.</string>
+    <string name="profile_reputation">Réputation : %1$s (%2$.1f)</string>
 </resources>
