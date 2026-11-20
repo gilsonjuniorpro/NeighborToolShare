@@ -115,5 +115,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-air-01",
+            title = "Portable air compressor",
+            category = "other",
+            neighborhoodLabel = "River Bend",
+            dailyPriceMinor = 3500,
+            depositMinor = 11000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
