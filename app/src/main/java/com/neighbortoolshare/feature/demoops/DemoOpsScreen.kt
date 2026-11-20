@@ -62,6 +62,16 @@ fun DemoOpsScreen(
                 text = stringResource(R.string.demo_ops_cycle_latency),
                 onClick = { latencyLabel = demoNetworkSimulator.cycleLatency().toString() },
             )
+            var failureOn by rememberSaveable { mutableStateOf(demoApiConfig.forceFailure) }
+            PrimaryButton(
+                text = stringResource(
+                    if (failureOn) R.string.demo_ops_failure_on else R.string.demo_ops_failure_off,
+                ),
+                onClick = {
+                    demoApiConfig.forceFailure = !demoApiConfig.forceFailure
+                    failureOn = demoApiConfig.forceFailure
+                },
+            )
         }
         PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)
     }

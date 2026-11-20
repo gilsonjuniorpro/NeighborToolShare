@@ -232,4 +232,6 @@
     <string name="neighborhood_groups_open">Grupos del barrio</string>
     <string name="demo_ops_latency">Latencia mock: %1$s ms</string>
     <string name="demo_ops_cycle_latency">Cambiar latencia mock</string>
+    <string name="demo_ops_failure_off">Forzar fallo de red: off</string>
+    <string name="demo_ops_failure_on">Forzar fallo de red: on</string>
 </resources>
