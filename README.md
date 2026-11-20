@@ -127,17 +127,17 @@ Use **Choose a demo profile** to switch roles. **Restore demo data** reloads the
 | 1 | Identity, trust, profiles | Done (auth OTP, profile, address, verification) |
 | 2 | Catalog (lender) | Done (inventory, editor, mock CRUD) |
 | 3 | Discovery (borrower) | Done (home rails, search, item detail, map/list shell, favorites) |
-| 4 | Booking | In progress (request, borrower/lender lists, confirm) |
-| 5 | Escrow / digital deposit | In progress (mock authorize on confirm) |
-| 6 | Pickup handoff + checklist | Planned |
-| 7 | During loan | Planned |
-| 8 | Return checklist | Planned |
-| 9 | Reputation & reviews | Planned |
-| 10 | Chat & notifications | In progress (notify-when-available mock) |
-| 11 | Wallet & payouts | Planned |
-| 12 | Disputes & admin | In progress (dispute mock API; admin UI next) |
+| 4 | Booking | Done (request, lists, detail lifecycle, chat) |
+| 5 | Escrow / digital deposit | Done (authorize, release UI, auto-release policy) |
+| 6 | Pickup handoff + checklist | Done |
+| 7 | During loan | In progress (overdue detection, chat) |
+| 8 | Return checklist | Done |
+| 9 | Reputation & reviews | In progress (scores/bands on profile) |
+| 10 | Chat & notifications | Done (booking chat + notify CTA) |
+| 11 | Wallet & payouts | Done (lender wallet + payout request) |
+| 12 | Disputes & admin | Done (open dispute + admin queue + demo ops) |
 | 13 | Neighborhood / community | Planned |
-| 14 | Demo ops, polish, quality | In progress |
+| 14 | Demo ops, polish, quality | In progress (scenario switcher live) |
 
 ---
 
