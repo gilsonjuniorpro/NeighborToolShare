@@ -23,6 +23,8 @@ fun RoleHubRoute(
     onSwitchProfile: () -> Unit,
     onSignIn: () -> Unit,
     onOpenProfile: () -> Unit,
+    onOpenAddress: () -> Unit,
+    onOpenVerification: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
@@ -34,6 +36,8 @@ fun RoleHubRoute(
         onSignIn = onSignIn,
         onSignOut = viewModel::signOut,
         onOpenProfile = onOpenProfile,
+        onOpenAddress = onOpenAddress,
+        onOpenVerification = onOpenVerification,
         modifier = modifier,
     )
 }
@@ -46,6 +50,8 @@ fun RoleHubScreen(
     onSignIn: () -> Unit,
     onSignOut: () -> Unit,
     onOpenProfile: () -> Unit,
+    onOpenAddress: () -> Unit,
+    onOpenVerification: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {
@@ -85,6 +91,14 @@ fun RoleHubScreen(
             PrimaryButton(
                 text = stringResource(R.string.profile_open),
                 onClick = onOpenProfile,
+            )
+            PrimaryButton(
+                text = stringResource(R.string.address_open),
+                onClick = onOpenAddress,
+            )
+            PrimaryButton(
+                text = stringResource(R.string.verification_open),
+                onClick = onOpenVerification,
             )
             PrimaryButton(
                 text = stringResource(R.string.auth_sign_out),

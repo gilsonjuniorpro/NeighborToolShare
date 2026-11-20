@@ -53,4 +53,25 @@
     <string name="profile_saved">Profil enregistré</string>
     <string name="profile_sign_in_required_title">Connexion requise</string>
     <string name="profile_sign_in_required_supporting">Connectez-vous pour modifier votre profil de voisinage.</string>
+    <string name="address_open">Adresses</string>
+    <string name="address_title">Adresse de voisinage</string>
+    <string name="address_supporting">Choisissez une épingle approximative. La rue exacte reste masquée jusqu’à confirmation de la réservation.</string>
+    <string name="address_loading">Chargement des adresses</string>
+    <string name="address_pins_label">Épingles approximatives</string>
+    <string name="address_public_preview">Aperçu public : %1$s</string>
+    <string name="address_exact_hidden">La rue exacte est masquée jusqu’à la confirmation de la réservation.</string>
+    <string name="address_saved_label">Enregistrées pour ce compte</string>
+    <string name="address_save">Enregistrer l’épingle sélectionnée</string>
+    <string name="address_saved">Adresse enregistrée</string>
+    <string name="address_sign_in_required">Connectez-vous pour gérer les adresses</string>
+    <string name="verification_open">Vérification</string>
+    <string name="verification_title">Vérification de confiance</string>
+    <string name="verification_loading">Mise à jour de la vérification</string>
+    <string name="verification_level">Niveau actuel : %1$s</string>
+    <string name="verification_high_risk_unlocked">Catégories à haut risque débloquées.</string>
+    <string name="verification_high_risk_locked">Terminez la vérification d’identité pour débloquer les outils à haut risque.</string>
+    <string name="verification_address_cta">Simuler la vérification d’adresse</string>
+    <string name="verification_id_cta">Simuler la vérification d’identité</string>
+    <string name="verification_updated">Vérification mise à jour</string>
+    <string name="verification_sign_in_required">Connectez-vous pour gérer la vérification</string>
 </resources>

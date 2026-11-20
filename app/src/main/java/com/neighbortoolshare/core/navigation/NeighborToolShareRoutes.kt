@@ -32,6 +32,12 @@ data class OtpRoute(
 @Serializable
 data object ProfileRoute
 
+@Serializable
+data object AddressRoute
+
+@Serializable
+data object VerificationRoute
+
 fun NavController.navigateToProfileHub(profile: DemoProfile) {
     val route = when (profile) {
         DemoProfile.BORROWER -> BorrowerHubRoute

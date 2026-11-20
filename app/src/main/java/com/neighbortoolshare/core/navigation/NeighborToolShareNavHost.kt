@@ -15,11 +15,13 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.neighbortoolshare.core.demo.DemoSessionViewModel
 import com.neighbortoolshare.core.demo.domain.DemoProfile
+import com.neighbortoolshare.feature.address.AddressRoute as AddressScreenRoute
 import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
 import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute as ProfileSelectionScreenRoute
+import com.neighbortoolshare.feature.verification.VerificationRoute as VerificationScreenRoute
 
 @Composable
 fun NeighborToolShareNavHost(
@@ -71,6 +73,8 @@ fun NeighborToolShareNavHost(
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
                 onOpenProfile = { navController.navigate(ProfileRoute) },
+                onOpenAddress = { navController.navigate(AddressRoute) },
+                onOpenVerification = { navController.navigate(VerificationRoute) },
             )
         }
         composable<LenderHubRoute> {
@@ -79,6 +83,8 @@ fun NeighborToolShareNavHost(
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
                 onOpenProfile = { navController.navigate(ProfileRoute) },
+                onOpenAddress = { navController.navigate(AddressRoute) },
+                onOpenVerification = { navController.navigate(VerificationRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -87,6 +93,8 @@ fun NeighborToolShareNavHost(
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
                 onOpenProfile = { navController.navigate(ProfileRoute) },
+                onOpenAddress = { navController.navigate(AddressRoute) },
+                onOpenVerification = { navController.navigate(VerificationRoute) },
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -95,6 +103,8 @@ fun NeighborToolShareNavHost(
                 onSwitchProfile = ::switchProfile,
                 onSignIn = ::openSignIn,
                 onOpenProfile = { navController.navigate(ProfileRoute) },
+                onOpenAddress = { navController.navigate(AddressRoute) },
+                onOpenVerification = { navController.navigate(VerificationRoute) },
             )
         }
         composable<SignInRoute> {
@@ -121,6 +131,18 @@ fun NeighborToolShareNavHost(
         }
         composable<ProfileRoute> {
             ProfileScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
+            )
+        }
+        composable<AddressRoute> {
+            AddressScreenRoute(
+                onBack = { navController.popBackStack() },
+                onSignIn = ::openSignIn,
+            )
+        }
+        composable<VerificationRoute> {
+            VerificationScreenRoute(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
             )
