@@ -239,4 +239,5 @@
     <string name="availability_calendar_days">Dias abertos: %1$s</string>
     <string name="demo_ops_timeout_off">Forçar timeout de rede: off</string>
     <string name="demo_ops_timeout_on">Forçar timeout de rede: on</string>
+    <string name="demo_ops_reset_knobs">Redefinir controles de rede</string>
 </resources>

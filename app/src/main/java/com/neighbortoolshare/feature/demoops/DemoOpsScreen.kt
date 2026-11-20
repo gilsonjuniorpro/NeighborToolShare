@@ -96,6 +96,15 @@ fun DemoOpsScreen(
                     timeoutOn = demoApiConfig.forceTimeout
                 },
             )
+            PrimaryButton(
+                text = stringResource(R.string.demo_ops_reset_knobs),
+                onClick = {
+                    demoApiConfig.reset()
+                    latencyLabel = demoApiConfig.latencyMillis.toString()
+                    failureOn = false
+                    timeoutOn = false
+                },
+            )
         }
         PrimaryButton(text = stringResource(R.string.action_back), onClick = onBack)
     }

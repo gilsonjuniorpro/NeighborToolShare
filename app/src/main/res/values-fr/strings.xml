@@ -239,4 +239,5 @@
     <string name="availability_calendar_days">Jours ouverts : %1$s</string>
     <string name="demo_ops_timeout_off">Forcer le délai d’attente réseau : off</string>
     <string name="demo_ops_timeout_on">Forcer le délai d’attente réseau : on</string>
+    <string name="demo_ops_reset_knobs">Réinitialiser les réglages réseau</string>
 </resources>
