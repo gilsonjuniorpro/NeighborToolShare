@@ -155,5 +155,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-digger-01",
+            title = "Post hole digger",
+            category = "other",
+            neighborhoodLabel = "Greenwood Ave",
+            dailyPriceMinor = 1100,
+            depositMinor = 3000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
