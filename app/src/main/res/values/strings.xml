@@ -210,4 +210,11 @@
     <string name="demo_ops_title">Demo scenarios</string>
     <string name="demo_ops_hint">Selected scenario coaching tip appears below.</string>
     <string name="profile_reputation">Reputation: %1$s (%2$.1f)</string>
+    <string name="notifications_open">Notifications</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_loading">Loading notifications</string>
+    <string name="notifications_empty_title">Inbox clear</string>
+    <string name="notifications_empty_supporting">Booking and deposit alerts will show up here.</string>
+    <string name="notifications_mark_read">Mark read</string>
+    <string name="notifications_signed_out">Sign in to see your notification inbox.</string>
 </resources>
