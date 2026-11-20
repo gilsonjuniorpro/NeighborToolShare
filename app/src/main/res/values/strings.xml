@@ -203,4 +203,7 @@
     <string name="booking_detail_open_chat">Open chat</string>
     <string name="item_detail_notify">Notify when available</string>
     <string name="item_detail_notify_saved">Availability alert saved</string>
+    <string name="inventory_pause">Pause listing</string>
+    <string name="inventory_archive">Archive listing</string>
+    <string name="inventory_publish">Publish listing</string>
 </resources>

@@ -52,6 +52,9 @@ fun InventoryRoute(
             items = state.items,
             dailyPrice = viewModel::dailyPrice,
             deposit = viewModel::deposit,
+            onPause = viewModel::pauseItem,
+            onArchive = viewModel::archiveItem,
+            onPublish = viewModel::publishItem,
             onBack = onBack,
             onRetry = viewModel::refresh,
         )
@@ -63,6 +66,9 @@ fun InventoryScreen(
     items: List<ToolItemSummary>,
     dailyPrice: (ToolItemSummary) -> com.neighbortoolshare.core.money.Money,
     deposit: (ToolItemSummary) -> com.neighbortoolshare.core.money.Money,
+    onPause: (String) -> Unit,
+    onArchive: (String) -> Unit,
+    onPublish: (String) -> Unit,
     onBack: () -> Unit,
     onRetry: () -> Unit,
     modifier: Modifier = Modifier,
@@ -104,6 +110,18 @@ fun InventoryScreen(
                     MoneyText(money = dailyPrice(item))
                     Text(text = stringResource(R.string.inventory_deposit_label))
                     MoneyText(money = deposit(item))
+                    PrimaryButton(
+                        text = stringResource(R.string.inventory_pause),
+                        onClick = { onPause(item.id) },
+                    )
+                    PrimaryButton(
+                        text = stringResource(R.string.inventory_archive),
+                        onClick = { onArchive(item.id) },
+                    )
+                    PrimaryButton(
+                        text = stringResource(R.string.inventory_publish),
+                        onClick = { onPublish(item.id) },
+                    )
                 }
                 HorizontalDivider()
             }
