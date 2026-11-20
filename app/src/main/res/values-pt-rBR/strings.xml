@@ -18,7 +18,7 @@
     <string name="demo_restoring">Restaurando dados de demonstração</string>
     <string name="demo_restore_success">Dados de demonstração restaurados</string>
     <string name="hub_borrower_title">Experiência do tomador</string>
-    <string name="hub_borrower_supporting">Em breve: descobrir ferramentas próximas, reservar um horário e concluir depósito + checklists.</string>
+    <string name="hub_borrower_supporting">Descubra ferramentas perto de você, reserve um horário, conclua depósito + checklists e converse com locadores.</string>
     <string name="hub_lender_title">Experiência do prestador</string>
     <string name="hub_lender_supporting">Em breve: publicar ferramentas, gerenciar disponibilidade, aceitar pedidos e liberar depósitos.</string>
     <string name="hub_admin_title">Admin / operações</string>

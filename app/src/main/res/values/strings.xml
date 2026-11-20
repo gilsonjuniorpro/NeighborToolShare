@@ -18,7 +18,7 @@
     <string name="demo_restoring">Restoring demo data</string>
     <string name="demo_restore_success">Demo data restored</string>
     <string name="hub_borrower_title">Borrower experience</string>
-    <string name="hub_borrower_supporting">Coming next: discover nearby tools, reserve a slot, and complete deposit + checklist flows.</string>
+    <string name="hub_borrower_supporting">Discover nearby tools, reserve a slot, complete deposit + checklist flows, and chat with lenders.</string>
     <string name="hub_lender_title">Lender experience</string>
     <string name="hub_lender_supporting">Coming next: publish tools, manage availability, accept requests, and release deposits.</string>
     <string name="hub_admin_title">Admin / operations</string>
