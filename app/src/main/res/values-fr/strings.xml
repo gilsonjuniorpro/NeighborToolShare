@@ -91,4 +91,15 @@
     <string name="item_editor_deposit_preview">Dépôt suggéré : %1$s</string>
     <string name="item_editor_save_draft">Enregistrer le brouillon</string>
     <string name="item_editor_saved">Brouillon enregistré</string>
+    <string name="discovery_open">Découvrir des outils</string>
+    <string name="discovery_title">Près de vous</string>
+    <string name="discovery_loading">Chargement des outils à proximité</string>
+    <string name="discovery_empty_title">Aucun outil à proximité</string>
+    <string name="discovery_empty_supporting">Restaurez les données de démo ou élargissez le rayon de recherche.</string>
+    <string name="discovery_section_near_you">Près de vous</string>
+    <string name="discovery_section_available_today">Disponible aujourd’hui</string>
+    <string name="discovery_section_low_deposit">Dépôt faible</string>
+    <string name="discovery_section_popular">Populaire dans le quartier</string>
+    <string name="discovery_item_meta">%1$s · %2$s</string>
+    <string name="search_open">Rechercher des outils</string>
 </resources>
