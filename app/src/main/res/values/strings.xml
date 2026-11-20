@@ -250,4 +250,6 @@
     <string name="category_generator">Generator</string>
     <string name="category_camping">Camping</string>
     <string name="category_other">Other</string>
+    <string name="lender_owner_detail_title">Owner controls</string>
+    <string name="lender_owner_detail_status">Status: %1$s</string>
 </resources>
