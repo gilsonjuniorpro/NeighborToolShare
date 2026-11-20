@@ -20,7 +20,7 @@
     <string name="hub_borrower_title">Borrower experience</string>
     <string name="hub_borrower_supporting">Discover nearby tools, reserve a slot, complete deposit + checklist flows, and chat with lenders.</string>
     <string name="hub_lender_title">Lender experience</string>
-    <string name="hub_lender_supporting">Coming next: publish tools, manage availability, accept requests, and release deposits.</string>
+    <string name="hub_lender_supporting">Publish tools, manage availability, accept requests, release deposits, and request payouts.</string>
     <string name="hub_admin_title">Admin / operations</string>
     <string name="hub_admin_supporting">Coming next: dispute queue, evidence review, and deposit decisions.</string>
     <string name="hub_neighborhood_title">Neighborhood / trust</string>

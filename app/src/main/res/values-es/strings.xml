@@ -20,7 +20,7 @@
     <string name="hub_borrower_title">Experiencia del prestatario</string>
     <string name="hub_borrower_supporting">Descubre herramientas cercanas, reserva un horario, completa depósito + checklists y chatea con prestadores.</string>
     <string name="hub_lender_title">Experiencia del prestamista</string>
-    <string name="hub_lender_supporting">Próximamente: publicar herramientas, gestionar disponibilidad, aceptar solicitudes y liberar depósitos.</string>
+    <string name="hub_lender_supporting">Publica herramientas, gestiona disponibilidad, acepta solicitudes, libera depósitos y pide retiros.</string>
     <string name="hub_admin_title">Admin / operaciones</string>
     <string name="hub_admin_supporting">Próximamente: cola de disputas, revisión de evidencias y decisiones de depósito.</string>
     <string name="hub_neighborhood_title">Barrio / confianza</string>
