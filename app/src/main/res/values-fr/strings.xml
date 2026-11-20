@@ -176,4 +176,9 @@
     <string name="deposit_release_loading">Chargement de la caution</string>
     <string name="deposit_release_status">Statut de la retenue : %1$s</string>
     <string name="deposit_release_action">Libérer la caution</string>
+    <string name="open_dispute_title">Ouvrir un litige</string>
+    <string name="open_dispute_reason_label">Que s’est-il passé ?</string>
+    <string name="open_dispute_submit">Envoyer le litige</string>
+    <string name="open_dispute_success_title">Litige ouvert</string>
+    <string name="open_dispute_success_supporting">Les opérations examineront le dossier de preuves.</string>
 </resources>

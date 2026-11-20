@@ -176,4 +176,9 @@
     <string name="deposit_release_loading">Carregando depósito</string>
     <string name="deposit_release_status">Status da retenção: %1$s</string>
     <string name="deposit_release_action">Liberar depósito</string>
+    <string name="open_dispute_title">Abrir disputa</string>
+    <string name="open_dispute_reason_label">O que deu errado?</string>
+    <string name="open_dispute_submit">Enviar disputa</string>
+    <string name="open_dispute_success_title">Disputa aberta</string>
+    <string name="open_dispute_success_supporting">Operações vão revisar o pacote de evidências.</string>
 </resources>

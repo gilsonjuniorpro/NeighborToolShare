@@ -35,6 +35,7 @@ import com.neighbortoolshare.feature.booking.BookingDetailRoute as BookingDetail
 import com.neighbortoolshare.feature.checklist.PickupChecklistRoute as PickupChecklistScreenRoute
 import com.neighbortoolshare.feature.checklist.ReturnChecklistRoute as ReturnChecklistScreenRoute
 import com.neighbortoolshare.feature.escrow.DepositReleaseRoute as DepositReleaseScreenRoute
+import com.neighbortoolshare.feature.disputes.OpenDisputeRoute as OpenDisputeScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -244,6 +245,9 @@ fun NeighborToolShareNavHost(
         }
         composable<DepositReleaseRoute> {
             DepositReleaseScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<OpenDisputeRoute> {
+            OpenDisputeScreenRoute(onBack = { navController.popBackStack() })
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })

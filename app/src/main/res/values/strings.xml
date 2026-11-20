@@ -176,4 +176,9 @@
     <string name="deposit_release_loading">Loading deposit hold</string>
     <string name="deposit_release_status">Hold status: %1$s</string>
     <string name="deposit_release_action">Release deposit</string>
+    <string name="open_dispute_title">Open dispute</string>
+    <string name="open_dispute_reason_label">What went wrong?</string>
+    <string name="open_dispute_submit">Submit dispute</string>
+    <string name="open_dispute_success_title">Dispute opened</string>
+    <string name="open_dispute_success_supporting">Operations will review the evidence package.</string>
 </resources>
