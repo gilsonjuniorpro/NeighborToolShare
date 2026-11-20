@@ -54,6 +54,9 @@ data class BookingRequestRoute(val itemId: String)
 data object BorrowerBookingsRoute
 
 @Serializable
+data object LenderBookingsRoute
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
