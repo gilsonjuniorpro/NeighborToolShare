@@ -39,6 +39,15 @@ data object AddressRoute
 data object VerificationRoute
 
 @Serializable
+data object DiscoveryHomeRoute
+
+@Serializable
+data object SearchRoute
+
+@Serializable
+data class ItemDetailRoute(val itemId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
