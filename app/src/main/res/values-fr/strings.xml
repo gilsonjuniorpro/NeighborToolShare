@@ -206,4 +206,7 @@
     <string name="inventory_pause">Mettre en pause</string>
     <string name="inventory_archive">Archiver l’annonce</string>
     <string name="inventory_publish">Publier l’annonce</string>
+    <string name="demo_ops_open">Scénarios de démo</string>
+    <string name="demo_ops_title">Scénarios de démo</string>
+    <string name="demo_ops_hint">L’astuce du scénario sélectionné apparaît ci-dessous.</string>
 </resources>
