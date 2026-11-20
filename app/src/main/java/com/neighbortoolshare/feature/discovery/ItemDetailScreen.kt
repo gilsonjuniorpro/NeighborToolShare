@@ -22,6 +22,7 @@ import com.neighbortoolshare.core.ui.ErrorContent
 import com.neighbortoolshare.core.ui.LoadingContent
 import com.neighbortoolshare.core.ui.MoneyText
 import com.neighbortoolshare.core.ui.PrimaryButton
+import com.neighbortoolshare.feature.catalog.AvailabilityCalendarShell
 
 @Composable
 fun ItemDetailRoute(
@@ -76,6 +77,7 @@ fun ItemDetailScreen(
         Text(text = stringResource(R.string.item_detail_deposit))
         MoneyText(money = Money(item.depositMinor, item.currencyCode))
         Text(text = stringResource(R.string.item_detail_status, item.status))
+        AvailabilityCalendarShell(itemTitle = item.title, availableDaysLabel = "Fri–Sun")
         PrimaryButton(
             text = stringResource(
                 if (isFavorite) R.string.item_detail_favorite_remove else R.string.item_detail_favorite_add,
