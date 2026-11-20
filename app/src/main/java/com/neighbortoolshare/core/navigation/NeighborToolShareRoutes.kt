@@ -90,6 +90,9 @@ data object DemoOpsRoute
 data object NotificationInboxRoute
 
 @Serializable
+data class ActiveLoanRoute(val bookingId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable

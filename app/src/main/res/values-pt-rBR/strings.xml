@@ -217,4 +217,11 @@
     <string name="notifications_empty_supporting">Alertas de reserva e depósito aparecerão aqui.</string>
     <string name="notifications_mark_read">Marcar como lida</string>
     <string name="notifications_signed_out">Entre para ver sua caixa de notificações.</string>
+    <string name="active_loan_title">Empréstimo ativo</string>
+    <string name="active_loan_loading">Carregando empréstimo ativo</string>
+    <string name="active_loan_overdue">Este empréstimo está atrasado. Devolva a ferramenta ou peça uma extensão.</string>
+    <string name="active_loan_hours_left">%1$d horas restantes</string>
+    <string name="active_loan_extend">Estender por 1 dia</string>
+    <string name="active_loan_extend_success">Extensão salva</string>
+    <string name="booking_detail_open_active_loan">Empréstimo ativo</string>
 </resources>
