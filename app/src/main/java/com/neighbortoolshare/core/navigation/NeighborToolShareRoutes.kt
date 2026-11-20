@@ -48,6 +48,9 @@ data object SearchRoute
 data class ItemDetailRoute(val itemId: String)
 
 @Serializable
+data class BookingRequestRoute(val itemId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
