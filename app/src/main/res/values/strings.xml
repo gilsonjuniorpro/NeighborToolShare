@@ -146,4 +146,13 @@
     <string name="map_list_placeholder">Map preview is offline for this demo. Use the list below.</string>
     <string name="map_list_switch_list">Show list</string>
     <string name="map_list_switch_map">Show map</string>
+    <string name="pickup_checklist_title">Pickup checklist</string>
+    <string name="pickup_checklist_loading">Loading pickup checklist</string>
+    <string name="pickup_checklist_missing">Missing photos: %1$s</string>
+    <string name="pickup_checklist_add_photo">Add %1$s photo</string>
+    <string name="pickup_checklist_borrower_confirm">Borrower confirmed handoff</string>
+    <string name="pickup_checklist_lender_confirm">Lender confirmed handoff</string>
+    <string name="pickup_checklist_save">Save checklist</string>
+    <string name="pickup_checklist_complete">Checklist complete</string>
+    <string name="pickup_checklist_open">Pickup checklist</string>
 </resources>

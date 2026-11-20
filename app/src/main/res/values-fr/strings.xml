@@ -146,4 +146,13 @@
     <string name="map_list_placeholder">L’aperçu de la carte est hors ligne pour cette démo. Utilisez la liste ci-dessous.</string>
     <string name="map_list_switch_list">Afficher la liste</string>
     <string name="map_list_switch_map">Afficher la carte</string>
+    <string name="pickup_checklist_title">Checklist de retrait</string>
+    <string name="pickup_checklist_loading">Chargement de la checklist de retrait</string>
+    <string name="pickup_checklist_missing">Photos manquantes : %1$s</string>
+    <string name="pickup_checklist_add_photo">Ajouter la photo %1$s</string>
+    <string name="pickup_checklist_borrower_confirm">L’emprunteur a confirmé la remise</string>
+    <string name="pickup_checklist_lender_confirm">Le prêteur a confirmé la remise</string>
+    <string name="pickup_checklist_save">Enregistrer la checklist</string>
+    <string name="pickup_checklist_complete">Checklist terminée</string>
+    <string name="pickup_checklist_open">Checklist de retrait</string>
 </resources>

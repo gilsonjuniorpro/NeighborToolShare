@@ -146,4 +146,13 @@
     <string name="map_list_placeholder">La vista previa del mapa está sin conexión en esta demo. Usa la lista de abajo.</string>
     <string name="map_list_switch_list">Mostrar lista</string>
     <string name="map_list_switch_map">Mostrar mapa</string>
+    <string name="pickup_checklist_title">Lista de recogida</string>
+    <string name="pickup_checklist_loading">Cargando lista de recogida</string>
+    <string name="pickup_checklist_missing">Fotos faltantes: %1$s</string>
+    <string name="pickup_checklist_add_photo">Agregar foto %1$s</string>
+    <string name="pickup_checklist_borrower_confirm">El prestatario confirmó la entrega</string>
+    <string name="pickup_checklist_lender_confirm">El prestamista confirmó la entrega</string>
+    <string name="pickup_checklist_save">Guardar lista</string>
+    <string name="pickup_checklist_complete">Lista completa</string>
+    <string name="pickup_checklist_open">Lista de recogida</string>
 </resources>
