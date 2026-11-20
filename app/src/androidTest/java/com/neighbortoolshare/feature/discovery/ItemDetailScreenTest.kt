@@ -31,6 +31,8 @@ class ItemDetailScreenTest {
             NeighborToolShareTheme {
                 ItemDetailScreen(
                     item = item,
+                    isFavorite = false,
+                    onToggleFavorite = {},
                     onBack = {},
                     onRequestBooking = {},
                 )

@@ -34,9 +34,11 @@ fun ItemDetailRoute(
         ItemDetailUiState.Loading -> LoadingContent(stringResource(R.string.item_detail_loading))
         is ItemDetailUiState.Error -> ErrorContent(state.message, onRetry = viewModel::refresh)
         is ItemDetailUiState.Content -> ItemDetailScreen(
-            item = state.item,
+            item = state.content.item,
+            isFavorite = state.content.isFavorite,
+            onToggleFavorite = viewModel::toggleFavorite,
             onBack = onBack,
-            onRequestBooking = { onRequestBooking(state.item.id) },
+            onRequestBooking = { onRequestBooking(state.content.item.id) },
         )
     }
 }
@@ -44,6 +46,8 @@ fun ItemDetailRoute(
 @Composable
 fun ItemDetailScreen(
     item: ToolItemSummary,
+    isFavorite: Boolean,
+    onToggleFavorite: () -> Unit,
     onBack: () -> Unit,
     onRequestBooking: () -> Unit,
     modifier: Modifier = Modifier,
@@ -68,6 +72,12 @@ fun ItemDetailScreen(
         Text(text = stringResource(R.string.item_detail_deposit))
         MoneyText(money = Money(item.depositMinor, item.currencyCode))
         Text(text = stringResource(R.string.item_detail_status, item.status))
+        PrimaryButton(
+            text = stringResource(
+                if (isFavorite) R.string.item_detail_favorite_remove else R.string.item_detail_favorite_add,
+            ),
+            onClick = onToggleFavorite,
+        )
         PrimaryButton(
             text = stringResource(R.string.item_detail_request_booking),
             onClick = onRequestBooking,
