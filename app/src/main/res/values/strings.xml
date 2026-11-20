@@ -189,4 +189,10 @@
     <string name="admin_disputes_decide">Mark decided</string>
     <string name="admin_disputes_row">%1$s · %2$s</string>
     <string name="wallet_open">Wallet</string>
+    <string name="wallet_title">Lender wallet</string>
+    <string name="wallet_loading">Loading wallet</string>
+    <string name="wallet_available">Available</string>
+    <string name="wallet_pending">Pending payout</string>
+    <string name="wallet_request_payout">Request payout of available balance</string>
+    <string name="wallet_signed_out">Sign in as a lender to view wallet balances.</string>
 </resources>

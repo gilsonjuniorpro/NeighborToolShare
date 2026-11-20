@@ -189,4 +189,10 @@
     <string name="admin_disputes_decide">Marcar como decidida</string>
     <string name="admin_disputes_row">%1$s · %2$s</string>
     <string name="wallet_open">Billetera</string>
+    <string name="wallet_title">Billetera del prestamista</string>
+    <string name="wallet_loading">Cargando billetera</string>
+    <string name="wallet_available">Disponible</string>
+    <string name="wallet_pending">Pago pendiente</string>
+    <string name="wallet_request_payout">Solicitar pago del saldo disponible</string>
+    <string name="wallet_signed_out">Inicia sesión como prestamista para ver los saldos.</string>
 </resources>
