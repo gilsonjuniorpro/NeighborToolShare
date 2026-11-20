@@ -132,4 +132,11 @@
     <string name="borrower_bookings_empty_supporting">Découvrez un outil à proximité et envoyez une demande de location.</string>
     <string name="borrower_bookings_signed_out">Connectez-vous pour voir vos réservations.</string>
     <string name="borrower_bookings_row">%1$s · %2$s</string>
+    <string name="lender_bookings_open">Réservations entrantes</string>
+    <string name="lender_bookings_title">Réservations entrantes</string>
+    <string name="lender_bookings_loading">Chargement des réservations entrantes</string>
+    <string name="lender_bookings_empty_title">Aucune demande de réservation</string>
+    <string name="lender_bookings_empty_supporting">Lorsque des voisins demandent vos outils, ils apparaîtront ici.</string>
+    <string name="lender_bookings_signed_out">Connectez-vous pour gérer les demandes de réservation.</string>
+    <string name="lender_bookings_confirm">Confirmer la réservation</string>
 </resources>

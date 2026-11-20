@@ -132,4 +132,11 @@
     <string name="borrower_bookings_empty_supporting">Discover a nearby tool and send a rental request.</string>
     <string name="borrower_bookings_signed_out">Sign in to see your bookings.</string>
     <string name="borrower_bookings_row">%1$s · %2$s</string>
+    <string name="lender_bookings_open">Incoming bookings</string>
+    <string name="lender_bookings_title">Incoming bookings</string>
+    <string name="lender_bookings_loading">Loading incoming bookings</string>
+    <string name="lender_bookings_empty_title">No booking requests</string>
+    <string name="lender_bookings_empty_supporting">When neighbors request your tools, they will show up here.</string>
+    <string name="lender_bookings_signed_out">Sign in to manage booking requests.</string>
+    <string name="lender_bookings_confirm">Confirm booking</string>
 </resources>
