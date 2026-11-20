@@ -41,6 +41,9 @@ data object VerificationRoute
 @Serializable
 data object InventoryRoute
 
+@Serializable
+data object ItemEditorRoute
+
 fun NavController.navigateToProfileHub(profile: DemoProfile) {
     val route = when (profile) {
         DemoProfile.BORROWER -> BorrowerHubRoute

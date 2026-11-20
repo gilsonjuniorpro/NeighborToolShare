@@ -19,6 +19,7 @@ import com.neighbortoolshare.feature.address.AddressRoute as AddressScreenRoute
 import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.catalog.InventoryRoute as InventoryScreenRoute
+import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
 import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute as ProfileSelectionScreenRoute
@@ -77,6 +78,7 @@ fun NeighborToolShareNavHost(
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
+                onOpenItemEditor = null,
             )
         }
         composable<LenderHubRoute> {
@@ -88,6 +90,7 @@ fun NeighborToolShareNavHost(
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = { navController.navigate(InventoryRoute) },
+                onOpenItemEditor = { navController.navigate(ItemEditorRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -99,6 +102,7 @@ fun NeighborToolShareNavHost(
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
+                onOpenItemEditor = null,
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -110,6 +114,7 @@ fun NeighborToolShareNavHost(
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
                 onOpenInventory = null,
+                onOpenItemEditor = null,
             )
         }
         composable<SignInRoute> {
@@ -154,6 +159,9 @@ fun NeighborToolShareNavHost(
         }
         composable<InventoryRoute> {
             InventoryScreenRoute(onBack = { navController.popBackStack() })
+        }
+        composable<ItemEditorRoute> {
+            ItemEditorScreenRoute(onBack = { navController.popBackStack() })
         }
     }
 }
