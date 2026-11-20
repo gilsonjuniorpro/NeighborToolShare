@@ -96,7 +96,7 @@ fun ItemEditorScreen(
             FilterChip(
                 selected = uiState.category == category,
                 onClick = { onCategoryChange(category) },
-                label = { Text(category.storageKey) },
+                label = { Text(stringResource(category.labelRes())) },
             )
         }
         Text(

@@ -242,4 +242,12 @@
     <string name="demo_ops_reset_knobs">Restablecer controles de red</string>
     <string name="deposit_retain_half_action">Retener la mitad del depósito</string>
     <string name="admin_disputes_evidence">Evidencia: %1$s</string>
+    <string name="category_drill">Taladro</string>
+    <string name="category_ladder">Escalera</string>
+    <string name="category_sewing_machine">Máquina de coser</string>
+    <string name="category_saw">Sierra</string>
+    <string name="category_vacuum">Aspiradora</string>
+    <string name="category_generator">Generador</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_other">Otro</string>
 </resources>

@@ -242,4 +242,12 @@
     <string name="demo_ops_reset_knobs">Reset network knobs</string>
     <string name="deposit_retain_half_action">Retain half of deposit</string>
     <string name="admin_disputes_evidence">Evidence: %1$s</string>
+    <string name="category_drill">Drill</string>
+    <string name="category_ladder">Ladder</string>
+    <string name="category_sewing_machine">Sewing machine</string>
+    <string name="category_saw">Saw</string>
+    <string name="category_vacuum">Vacuum</string>
+    <string name="category_generator">Generator</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_other">Other</string>
 </resources>
