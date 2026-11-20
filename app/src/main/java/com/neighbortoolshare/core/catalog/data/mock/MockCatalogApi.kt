@@ -29,6 +29,12 @@ class MockCatalogApi @Inject constructor(
     override suspend fun listItems(): AppResult<List<ToolItemDto>> =
         simulator.run { items }
 
+    override suspend fun getItem(itemId: String): AppResult<ToolItemDto> {
+        val found = items.firstOrNull { it.id == itemId }
+            ?: return AppResult.failure(AppError.NotFound(resourceId = itemId))
+        return simulator.run { found }
+    }
+
     override suspend fun createItem(item: ToolItemDto): AppResult<ToolItemDto> {
         if (ProhibitedCategories.isProhibited(item.category)) {
             return AppResult.failure(AppError.Domain.ProhibitedCategory)
