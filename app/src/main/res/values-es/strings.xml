@@ -82,4 +82,13 @@
     <string name="inventory_empty_supporting">Restaura los datos de demostración o publica una herramienta.</string>
     <string name="inventory_item_meta">%1$s · %2$s · %3$s</string>
     <string name="inventory_deposit_label">Depósito sugerido</string>
+    <string name="item_editor_open">Agregar herramienta</string>
+    <string name="item_editor_title">Editor de herramienta</string>
+    <string name="item_editor_name_label">Título</string>
+    <string name="item_editor_price_label">Precio diario (unidades menores)</string>
+    <string name="item_editor_photos_label">Cantidad de fotos (mín. 2)</string>
+    <string name="item_editor_fee_preview">Vista previa de comisión: %1$s</string>
+    <string name="item_editor_deposit_preview">Depósito sugerido: %1$s</string>
+    <string name="item_editor_save_draft">Guardar borrador</string>
+    <string name="item_editor_saved">Borrador guardado</string>
 </resources>
