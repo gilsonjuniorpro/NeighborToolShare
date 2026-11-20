@@ -2,6 +2,10 @@
 
 **Do not delete branches after merge.** Dates continue through 2026.
 
+Progress checkpoint: demo loop features landed through active loan, neighborhood groups,
+notifications, wallet, disputes, escrow, checklists, and demo ops knobs. Continue quality,
+polish, and remaining catalog UX until 150 PRs after #106 (~#256).
+
 ## Batch A — Booking lifecycle (#107–#130)
 1. docs/readme-screenshots
 2. docs/pr-plan-150-finish
