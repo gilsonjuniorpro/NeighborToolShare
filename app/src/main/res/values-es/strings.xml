@@ -230,4 +230,6 @@
     <string name="neighborhood_groups_empty_supporting">Restaura los datos de demo para sembrar círculos de confianza.</string>
     <string name="neighborhood_groups_meta">%1$s · %2$d miembros</string>
     <string name="neighborhood_groups_open">Grupos del barrio</string>
+    <string name="demo_ops_latency">Latencia mock: %1$s ms</string>
+    <string name="demo_ops_cycle_latency">Cambiar latencia mock</string>
 </resources>
