@@ -195,4 +195,10 @@
     <string name="wallet_pending">Pending payout</string>
     <string name="wallet_request_payout">Request payout of available balance</string>
     <string name="wallet_signed_out">Sign in as a lender to view wallet balances.</string>
+    <string name="chat_title">Booking chat</string>
+    <string name="chat_loading">Loading messages</string>
+    <string name="chat_empty">No messages yet. Say hello to coordinate pickup.</string>
+    <string name="chat_input_label">Message</string>
+    <string name="chat_send">Send</string>
+    <string name="booking_detail_open_chat">Open chat</string>
 </resources>

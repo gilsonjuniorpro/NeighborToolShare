@@ -195,4 +195,10 @@
     <string name="wallet_pending">Saque pendente</string>
     <string name="wallet_request_payout">Solicitar saque do saldo disponível</string>
     <string name="wallet_signed_out">Entre como locador para ver os saldos da carteira.</string>
+    <string name="chat_title">Chat da reserva</string>
+    <string name="chat_loading">Carregando mensagens</string>
+    <string name="chat_empty">Nenhuma mensagem ainda. Diga olá para combinar a retirada.</string>
+    <string name="chat_input_label">Mensagem</string>
+    <string name="chat_send">Enviar</string>
+    <string name="booking_detail_open_chat">Abrir chat</string>
 </resources>

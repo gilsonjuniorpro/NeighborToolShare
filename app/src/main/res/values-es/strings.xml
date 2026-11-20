@@ -195,4 +195,10 @@
     <string name="wallet_pending">Pago pendiente</string>
     <string name="wallet_request_payout">Solicitar pago del saldo disponible</string>
     <string name="wallet_signed_out">Inicia sesión como prestamista para ver los saldos.</string>
+    <string name="chat_title">Chat de la reserva</string>
+    <string name="chat_loading">Cargando mensajes</string>
+    <string name="chat_empty">Aún no hay mensajes. Saluda para coordinar la recogida.</string>
+    <string name="chat_input_label">Mensaje</string>
+    <string name="chat_send">Enviar</string>
+    <string name="booking_detail_open_chat">Abrir chat</string>
 </resources>

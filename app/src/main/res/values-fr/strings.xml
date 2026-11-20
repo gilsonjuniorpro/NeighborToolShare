@@ -195,4 +195,10 @@
     <string name="wallet_pending">Paiement en attente</string>
     <string name="wallet_request_payout">Demander le paiement du solde disponible</string>
     <string name="wallet_signed_out">Connectez-vous en tant que prêteur pour voir les soldes.</string>
+    <string name="chat_title">Chat de réservation</string>
+    <string name="chat_loading">Chargement des messages</string>
+    <string name="chat_empty">Aucun message pour l’instant. Dites bonjour pour coordonner le retrait.</string>
+    <string name="chat_input_label">Message</string>
+    <string name="chat_send">Envoyer</string>
+    <string name="booking_detail_open_chat">Ouvrir le chat</string>
 </resources>

@@ -81,6 +81,9 @@ data object AdminDisputeQueueRoute
 data object WalletRoute
 
 @Serializable
+data class ChatRoute(val bookingId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
