@@ -22,7 +22,7 @@
     <string name="hub_lender_title">Expérience prêteur</string>
     <string name="hub_lender_supporting">Publiez des outils, gérez la disponibilité, acceptez les demandes, libérez les dépôts et demandez des paiements.</string>
     <string name="hub_admin_title">Admin / opérations</string>
-    <string name="hub_admin_supporting">À venir : file de litiges, revue des preuves et décisions de dépôt.</string>
+    <string name="hub_admin_supporting">Examinez la file de litiges, inspectez les preuves, décidez des dépôts et lancez des scénarios de démo.</string>
     <string name="hub_neighborhood_title">Quartier / confiance</string>
     <string name="hub_neighborhood_supporting">Parcourez les cercles de confiance locaux, les bandes de réputation et les voisins vérifiés.</string>
     <string name="action_back">Retour</string>

@@ -22,7 +22,7 @@
     <string name="hub_lender_title">Experiência do prestador</string>
     <string name="hub_lender_supporting">Publique ferramentas, gerencie disponibilidade, aceite pedidos, libere depósitos e solicite saques.</string>
     <string name="hub_admin_title">Admin / operações</string>
-    <string name="hub_admin_supporting">Em breve: fila de disputas, revisão de evidências e decisões de depósito.</string>
+    <string name="hub_admin_supporting">Revise a fila de disputas, analise evidências, decida depósitos e rode cenários de demo.</string>
     <string name="hub_neighborhood_title">Bairro / confiança</string>
     <string name="hub_neighborhood_supporting">Veja círculos de confiança locais, faixas de reputação e vizinhos verificados.</string>
     <string name="action_back">Voltar</string>

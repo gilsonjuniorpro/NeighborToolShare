@@ -22,7 +22,7 @@
     <string name="hub_lender_title">Experiencia del prestamista</string>
     <string name="hub_lender_supporting">Publica herramientas, gestiona disponibilidad, acepta solicitudes, libera depósitos y pide retiros.</string>
     <string name="hub_admin_title">Admin / operaciones</string>
-    <string name="hub_admin_supporting">Próximamente: cola de disputas, revisión de evidencias y decisiones de depósito.</string>
+    <string name="hub_admin_supporting">Revisa la cola de disputas, inspecciona evidencias, decide depósitos y ejecuta escenarios de demo.</string>
     <string name="hub_neighborhood_title">Barrio / confianza</string>
     <string name="hub_neighborhood_supporting">Explora círculos de confianza locales, bandas de reputación y vecinos verificados.</string>
     <string name="action_back">Atrás</string>
