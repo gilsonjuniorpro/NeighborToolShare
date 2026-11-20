@@ -21,6 +21,12 @@ import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.catalog.InventoryRoute as InventoryScreenRoute
 import com.neighbortoolshare.feature.discovery.DiscoveryHomeRoute as DiscoveryHomeScreenRoute
 import com.neighbortoolshare.feature.discovery.SearchRoute as SearchScreenRoute
+import com.neighbortoolshare.feature.discovery.MapListTwinScreen
+import com.neighbortoolshare.feature.discovery.SearchViewModel
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.neighbortoolshare.feature.discovery.SearchUiState
 import com.neighbortoolshare.feature.discovery.ItemDetailRoute as ItemDetailScreenRoute
 import com.neighbortoolshare.feature.booking.BookingRequestRoute as BookingRequestScreenRoute
 import com.neighbortoolshare.feature.booking.BorrowerBookingsRoute as BorrowerBookingsScreenRoute
@@ -172,12 +178,24 @@ fun NeighborToolShareNavHost(
                 onBack = { navController.popBackStack() },
                 onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
                 onOpenSearch = { navController.navigate(SearchRoute) },
+                onOpenMapList = { navController.navigate(MapListRoute) },
             )
         }
         composable<SearchRoute> {
             SearchScreenRoute(
                 onBack = { navController.popBackStack() },
                 onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
+            )
+        }
+        composable<MapListRoute> {
+            val searchViewModel: SearchViewModel = hiltViewModel()
+            val searchState by searchViewModel.uiState.collectAsStateWithLifecycle()
+            androidx.compose.runtime.LaunchedEffect(Unit) { searchViewModel.search() }
+            val items = (searchState as? SearchUiState.Content)?.items.orEmpty()
+            MapListTwinScreen(
+                items = items,
+                onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
+                onBack = { navController.popBackStack() },
             )
         }
         composable<ItemDetailRoute> {

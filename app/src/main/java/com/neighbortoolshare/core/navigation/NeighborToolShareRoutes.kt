@@ -45,6 +45,9 @@ data object DiscoveryHomeRoute
 data object SearchRoute
 
 @Serializable
+data object MapListRoute
+
+@Serializable
 data class ItemDetailRoute(val itemId: String)
 
 @Serializable

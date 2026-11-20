@@ -35,6 +35,7 @@ class DiscoveryHomeScreenTest {
                     sections = listOf(HomeSection(HomeSectionType.NEAR_YOU, listOf(item))),
                     onOpenItem = {},
                     onOpenSearch = {},
+                    onOpenMapList = {},
                     onBack = {},
                     onRetry = {},
                 )
