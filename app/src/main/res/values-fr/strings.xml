@@ -161,4 +161,15 @@
     <string name="return_checklist_save">Enregistrer la checklist de retour</string>
     <string name="return_checklist_open">Checklist de retour</string>
     <string name="return_checklist_complete">Checklist de retour terminée</string>
+    <string name="booking_detail_title">Détail de la réservation</string>
+    <string name="booking_detail_loading">Chargement de la réservation</string>
+    <string name="booking_detail_status">Statut : %1$s</string>
+    <string name="booking_detail_ready">Marquer prêt au retrait</string>
+    <string name="booking_detail_start">Démarrer le prêt actif</string>
+    <string name="booking_detail_return">Marquer retour en attente</string>
+    <string name="booking_detail_complete">Terminer la réservation</string>
+    <string name="booking_detail_open_pickup">Ouvrir la checklist de retrait</string>
+    <string name="booking_detail_open_return">Ouvrir la checklist de retour</string>
+    <string name="booking_detail_open_deposit">Libérer la caution</string>
+    <string name="booking_detail_open_dispute">Ouvrir un litige</string>
 </resources>

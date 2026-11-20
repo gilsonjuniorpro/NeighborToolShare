@@ -161,4 +161,15 @@
     <string name="return_checklist_save">Save return checklist</string>
     <string name="return_checklist_open">Return checklist</string>
     <string name="return_checklist_complete">Return checklist complete</string>
+    <string name="booking_detail_title">Booking detail</string>
+    <string name="booking_detail_loading">Loading booking</string>
+    <string name="booking_detail_status">Status: %1$s</string>
+    <string name="booking_detail_ready">Mark ready for pickup</string>
+    <string name="booking_detail_start">Start active loan</string>
+    <string name="booking_detail_return">Mark return pending</string>
+    <string name="booking_detail_complete">Complete booking</string>
+    <string name="booking_detail_open_pickup">Open pickup checklist</string>
+    <string name="booking_detail_open_return">Open return checklist</string>
+    <string name="booking_detail_open_deposit">Release deposit</string>
+    <string name="booking_detail_open_dispute">Open dispute</string>
 </resources>
