@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neighbor Tool Share</string>
+    <string name="home_scaffold_supporting">Empréstimo de ferramentas entre vizinhos. A base do app está pronta.</string>
+</resources>
