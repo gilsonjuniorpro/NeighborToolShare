@@ -41,6 +41,7 @@ fun AdminDisputeQueueRoute(
         is AdminDisputeQueueUiState.Error -> ErrorContent(state.message, onRetry = viewModel::refresh)
         is AdminDisputeQueueUiState.Content -> AdminDisputeQueueScreen(
             disputes = state.disputes,
+            evidenceLabels = state.evidenceLabels,
             errorMessage = state.errorMessage,
             onDecide = viewModel::decide,
             onBack = onBack,
@@ -52,6 +53,7 @@ fun AdminDisputeQueueRoute(
 @Composable
 fun AdminDisputeQueueScreen(
     disputes: List<Dispute>,
+    evidenceLabels: Map<String, List<String>> = emptyMap(),
     errorMessage: String?,
     onDecide: (String) -> Unit,
     onBack: () -> Unit,
@@ -74,6 +76,9 @@ fun AdminDisputeQueueScreen(
                 style = MaterialTheme.typography.titleMedium,
             )
             Text(text = dispute.reason)
+            evidenceLabels[dispute.id].orEmpty().forEach { label ->
+                Text(text = stringResource(R.string.admin_disputes_evidence, label), color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             PrimaryButton(text = stringResource(R.string.admin_disputes_decide), onClick = { onDecide(dispute.id) })
             HorizontalDivider()
         }

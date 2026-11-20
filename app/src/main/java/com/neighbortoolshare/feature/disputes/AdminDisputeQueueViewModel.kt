@@ -2,6 +2,7 @@ package com.neighbortoolshare.feature.disputes
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.neighbortoolshare.core.disputes.domain.DisputeEvidenceRepository
 import com.neighbortoolshare.core.disputes.domain.DisputeRepository
 import com.neighbortoolshare.core.disputes.domain.DisputeStatus
 import com.neighbortoolshare.core.result.AppResult
@@ -15,6 +16,7 @@ import javax.inject.Inject
 @HiltViewModel
 class AdminDisputeQueueViewModel @Inject constructor(
     private val disputeRepository: DisputeRepository,
+    private val disputeEvidenceRepository: DisputeEvidenceRepository,
 ) : ViewModel() {
     private val _uiState = MutableStateFlow<AdminDisputeQueueUiState>(AdminDisputeQueueUiState.Loading)
     val uiState: StateFlow<AdminDisputeQueueUiState> = _uiState.asStateFlow()
@@ -29,7 +31,10 @@ class AdminDisputeQueueViewModel @Inject constructor(
                     _uiState.value = if (result.value.isEmpty()) {
                         AdminDisputeQueueUiState.Empty
                     } else {
-                        AdminDisputeQueueUiState.Content(result.value)
+                        val labels = result.value.associate { dispute ->
+                            dispute.id to disputeEvidenceRepository.listForDispute(dispute.id).map { it.label }
+                        }
+                        AdminDisputeQueueUiState.Content(result.value, evidenceLabels = labels)
                     }
                 }
                 is AppResult.Failure -> _uiState.value = AdminDisputeQueueUiState.Error(result.error.message)

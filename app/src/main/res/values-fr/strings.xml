@@ -241,4 +241,5 @@
     <string name="demo_ops_timeout_on">Forcer le délai d’attente réseau : on</string>
     <string name="demo_ops_reset_knobs">Réinitialiser les réglages réseau</string>
     <string name="deposit_retain_half_action">Retenir la moitié du dépôt</string>
+    <string name="admin_disputes_evidence">Preuve : %1$s</string>
 </resources>
