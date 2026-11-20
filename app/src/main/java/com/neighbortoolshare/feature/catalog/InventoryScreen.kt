@@ -110,17 +110,11 @@ fun InventoryScreen(
                     MoneyText(money = dailyPrice(item))
                     Text(text = stringResource(R.string.inventory_deposit_label))
                     MoneyText(money = deposit(item))
-                    PrimaryButton(
-                        text = stringResource(R.string.inventory_pause),
-                        onClick = { onPause(item.id) },
-                    )
-                    PrimaryButton(
-                        text = stringResource(R.string.inventory_archive),
-                        onClick = { onArchive(item.id) },
-                    )
-                    PrimaryButton(
-                        text = stringResource(R.string.inventory_publish),
-                        onClick = { onPublish(item.id) },
+                    LenderItemOwnerDetail(
+                        item = item,
+                        onPause = { onPause(item.id) },
+                        onArchive = { onArchive(item.id) },
+                        onPublish = { onPublish(item.id) },
                     )
                 }
                 HorizontalDivider()
