@@ -55,5 +55,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-camp-01",
+            title = "4-person camping tent",
+            category = "camping",
+            neighborhoodLabel = "Hillside Trail",
+            dailyPriceMinor = 2_200,
+            depositMinor = 7_500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
