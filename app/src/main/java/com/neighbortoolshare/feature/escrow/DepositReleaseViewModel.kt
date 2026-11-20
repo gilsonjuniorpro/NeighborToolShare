@@ -5,14 +5,15 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.navigation.toRoute
 import com.neighbortoolshare.core.escrow.domain.DepositRepository
+import com.neighbortoolshare.core.money.Money
 import com.neighbortoolshare.core.navigation.DepositReleaseRoute
 import com.neighbortoolshare.core.result.AppResult
 import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import javax.inject.Inject
 
 @HiltViewModel
 class DepositReleaseViewModel @Inject constructor(
@@ -40,6 +41,23 @@ class DepositReleaseViewModel @Inject constructor(
         viewModelScope.launch {
             _uiState.value = current.copy(busy = true, errorMessage = null)
             when (val result = depositRepository.release(route.bookingId)) {
+                is AppResult.Success -> _uiState.value = DepositReleaseUiState.Ready(result.value)
+                is AppResult.Failure -> {
+                    _uiState.value = current.copy(busy = false, errorMessage = result.error.message)
+                }
+            }
+        }
+    }
+
+    fun retainHalf() {
+        val current = _uiState.value as? DepositReleaseUiState.Ready ?: return
+        viewModelScope.launch {
+            _uiState.value = current.copy(busy = true, errorMessage = null)
+            val half = Money(
+                amountMinor = current.hold.amount.amountMinor / 2,
+                currencyCode = current.hold.amount.currencyCode,
+            )
+            when (val result = depositRepository.capture(route.bookingId, half)) {
                 is AppResult.Success -> _uiState.value = DepositReleaseUiState.Ready(result.value)
                 is AppResult.Failure -> {
                     _uiState.value = current.copy(busy = false, errorMessage = result.error.message)
