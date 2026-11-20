@@ -48,6 +48,9 @@ class MockDisputeApi @Inject constructor(
         return simulator.run { found }
     }
 
+    override suspend fun listOpen(): AppResult<List<Dispute>> =
+        simulator.run { disputes.filter { it.status != DisputeStatus.CLOSED && it.status != DisputeStatus.DECIDED } }
+
     override suspend fun transition(disputeId: String, to: DisputeStatus): AppResult<Dispute> {
         val existing = disputes.firstOrNull { it.id == disputeId }
             ?: return AppResult.failure(AppError.NotFound(resourceId = disputeId))
