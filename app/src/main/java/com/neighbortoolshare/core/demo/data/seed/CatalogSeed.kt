@@ -145,5 +145,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-heat-01",
+            title = "Variable heat gun",
+            category = "other",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 1400,
+            depositMinor = 3500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
