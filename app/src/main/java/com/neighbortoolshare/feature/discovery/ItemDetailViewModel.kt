@@ -6,7 +6,10 @@ import androidx.lifecycle.viewModelScope
 import androidx.navigation.toRoute
 import com.neighbortoolshare.core.catalog.domain.CatalogRepository
 import com.neighbortoolshare.core.catalog.domain.ToolItemSummary
+import com.neighbortoolshare.core.auth.domain.AuthRepository
 import com.neighbortoolshare.core.favorites.domain.FavoritesRepository
+import com.neighbortoolshare.core.notify.domain.AvailabilityAlertRepository
+import kotlinx.coroutines.flow.first
 import com.neighbortoolshare.core.navigation.ItemDetailRoute
 import com.neighbortoolshare.core.result.AppResult
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -20,6 +23,7 @@ import javax.inject.Inject
 data class ItemDetailContent(
     val item: ToolItemSummary,
     val isFavorite: Boolean,
+    val notifyMessage: String? = null,
 )
 
 sealed interface ItemDetailUiState {
@@ -33,6 +37,8 @@ class ItemDetailViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
     private val catalogRepository: CatalogRepository,
     private val favoritesRepository: FavoritesRepository,
+    private val availabilityAlertRepository: AvailabilityAlertRepository,
+    private val authRepository: AuthRepository,
 ) : ViewModel() {
     private val route = savedStateHandle.toRoute<ItemDetailRoute>()
 
@@ -66,6 +72,31 @@ class ItemDetailViewModel @Inject constructor(
                 _uiState.update {
                     ItemDetailUiState.Content(
                         current.content.copy(isFavorite = !current.content.isFavorite),
+                    )
+                }
+            }
+        }
+    }
+
+    fun notifyWhenAvailable() {
+        viewModelScope.launch {
+            val current = _uiState.value as? ItemDetailUiState.Content ?: return@launch
+            val user = authRepository.currentUser.first()
+            if (user == null) {
+                _uiState.value = ItemDetailUiState.Content(
+                    current.content.copy(notifyMessage = "Sign in required"),
+                )
+                return@launch
+            }
+            when (val result = availabilityAlertRepository.subscribe(route.itemId, user.id)) {
+                is AppResult.Success -> {
+                    _uiState.value = ItemDetailUiState.Content(
+                        current.content.copy(notifyMessage = "saved"),
+                    )
+                }
+                is AppResult.Failure -> {
+                    _uiState.value = ItemDetailUiState.Content(
+                        current.content.copy(notifyMessage = result.error.message),
                     )
                 }
             }
