@@ -155,4 +155,10 @@
     <string name="pickup_checklist_save">Guardar lista</string>
     <string name="pickup_checklist_complete">Lista completa</string>
     <string name="pickup_checklist_open">Lista de recogida</string>
+    <string name="return_checklist_title">Lista de devolución</string>
+    <string name="return_checklist_loading">Cargando lista de devolución</string>
+    <string name="return_checklist_damage">Reportar daño</string>
+    <string name="return_checklist_save">Guardar lista de devolución</string>
+    <string name="return_checklist_open">Lista de devolución</string>
+    <string name="return_checklist_complete">Lista de devolución completa</string>
 </resources>
