@@ -20,6 +20,7 @@ import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
 import com.neighbortoolshare.feature.catalog.InventoryRoute as InventoryScreenRoute
 import com.neighbortoolshare.feature.discovery.DiscoveryHomeRoute as DiscoveryHomeScreenRoute
+import com.neighbortoolshare.feature.discovery.SearchRoute as SearchScreenRoute
 import com.neighbortoolshare.feature.catalog.ItemEditorRoute as ItemEditorScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
@@ -165,6 +166,12 @@ fun NeighborToolShareNavHost(
                 onBack = { navController.popBackStack() },
                 onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
                 onOpenSearch = { navController.navigate(SearchRoute) },
+            )
+        }
+        composable<SearchRoute> {
+            SearchScreenRoute(
+                onBack = { navController.popBackStack() },
+                onOpenItem = { itemId -> navController.navigate(ItemDetailRoute(itemId)) },
             )
         }
         composable<InventoryRoute> {
