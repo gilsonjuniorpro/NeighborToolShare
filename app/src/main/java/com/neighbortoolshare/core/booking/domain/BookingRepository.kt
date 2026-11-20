@@ -22,4 +22,5 @@ interface BookingRepository {
     suspend fun listBookingsForBorrower(userId: String): AppResult<List<Booking>>
     suspend fun listBookingsForLender(userId: String): AppResult<List<Booking>>
     suspend fun transition(bookingId: String, to: BookingStatus): AppResult<Booking>
+    suspend fun extendBooking(request: ExtendBookingRequest): AppResult<Booking>
 }
