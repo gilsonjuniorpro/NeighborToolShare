@@ -65,5 +65,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-saw-01",
+            title = "Circular saw",
+            category = "saw",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 2_800,
+            depositMinor = 9_000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
