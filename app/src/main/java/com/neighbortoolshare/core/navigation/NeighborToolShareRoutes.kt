@@ -66,6 +66,15 @@ data class PickupChecklistRoute(val bookingId: String)
 data class ReturnChecklistRoute(val bookingId: String)
 
 @Serializable
+data class BookingDetailRoute(val bookingId: String)
+
+@Serializable
+data class DepositReleaseRoute(val bookingId: String)
+
+@Serializable
+data class OpenDisputeRoute(val bookingId: String)
+
+@Serializable
 data object InventoryRoute
 
 @Serializable
