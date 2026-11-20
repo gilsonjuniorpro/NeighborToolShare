@@ -141,4 +141,9 @@
     <string name="lender_bookings_confirm">Confirmer la réservation</string>
     <string name="item_detail_favorite_add">Enregistrer l’outil</string>
     <string name="item_detail_favorite_remove">Retirer l’outil enregistré</string>
+    <string name="map_list_open">Carte et liste</string>
+    <string name="map_list_title">Carte à proximité</string>
+    <string name="map_list_placeholder">L’aperçu de la carte est hors ligne pour cette démo. Utilisez la liste ci-dessous.</string>
+    <string name="map_list_switch_list">Afficher la liste</string>
+    <string name="map_list_switch_map">Afficher la carte</string>
 </resources>
