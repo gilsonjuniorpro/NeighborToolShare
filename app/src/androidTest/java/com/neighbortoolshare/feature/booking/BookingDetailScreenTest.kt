@@ -48,6 +48,7 @@ class BookingDetailScreenTest {
                     onOpenDeposit = {},
                     onOpenDispute = {},
                     onOpenChat = {},
+                    onOpenActiveLoan = {},
                     onBack = {},
                 )
             }

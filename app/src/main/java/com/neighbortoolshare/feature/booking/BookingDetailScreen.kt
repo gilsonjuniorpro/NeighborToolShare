@@ -31,6 +31,7 @@ fun BookingDetailRoute(
     onOpenDeposit: (String) -> Unit,
     onOpenDispute: (String) -> Unit,
     onOpenChat: (String) -> Unit,
+    onOpenActiveLoan: (String) -> Unit,
     viewModel: BookingDetailViewModel = hiltViewModel(),
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -50,6 +51,7 @@ fun BookingDetailRoute(
             onOpenDeposit = { onOpenDeposit(state.booking.id) },
             onOpenDispute = { onOpenDispute(state.booking.id) },
             onOpenChat = { onOpenChat(state.booking.id) },
+            onOpenActiveLoan = { onOpenActiveLoan(state.booking.id) },
             onBack = onBack,
         )
     }
@@ -69,6 +71,7 @@ fun BookingDetailScreen(
     onOpenDeposit: () -> Unit,
     onOpenDispute: () -> Unit,
     onOpenChat: () -> Unit,
+    onOpenActiveLoan: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -99,6 +102,7 @@ fun BookingDetailScreen(
             PrimaryButton(text = stringResource(R.string.booking_detail_start), onClick = onStart, enabled = !busy)
         }
         if (booking.status == BookingStatus.ACTIVE) {
+            PrimaryButton(text = stringResource(R.string.booking_detail_open_active_loan), onClick = onOpenActiveLoan)
             PrimaryButton(text = stringResource(R.string.booking_detail_return), onClick = onReturnPending, enabled = !busy)
         }
         if (booking.status == BookingStatus.RETURN_PENDING) {
