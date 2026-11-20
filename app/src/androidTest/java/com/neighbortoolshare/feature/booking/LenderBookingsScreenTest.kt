@@ -38,6 +38,7 @@ class LenderBookingsScreenTest {
                 LenderBookingsScreen(
                     bookings = listOf(booking),
                     onConfirm = {},
+                    onOpenBooking = {},
                     onBack = {},
                     onRetry = {},
                 )
