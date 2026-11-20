@@ -117,4 +117,12 @@
     <string name="item_detail_deposit">Caution</string>
     <string name="item_detail_status">Statut : %1$s</string>
     <string name="item_detail_request_booking">Demander une réservation</string>
+    <string name="booking_request_title">Demander une réservation</string>
+    <string name="booking_request_loading">Chargement des détails de la réservation</string>
+    <string name="booking_request_message_label">Message au prêteur</string>
+    <string name="booking_request_submit">Envoyer la demande</string>
+    <string name="booking_request_submitting">Envoi de la demande…</string>
+    <string name="booking_request_success_title">Demande envoyée</string>
+    <string name="booking_request_success_supporting">Votre réservation est en attente de confirmation du prêteur.</string>
+    <string name="booking_request_booking_id">Réservation %1$s</string>
 </resources>
