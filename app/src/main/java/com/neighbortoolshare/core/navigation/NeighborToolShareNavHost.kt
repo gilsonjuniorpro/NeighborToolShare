@@ -18,6 +18,7 @@ import com.neighbortoolshare.core.demo.domain.DemoProfile
 import com.neighbortoolshare.feature.address.AddressRoute as AddressScreenRoute
 import com.neighbortoolshare.feature.auth.OtpRoute as OtpScreenRoute
 import com.neighbortoolshare.feature.auth.SignInRoute as SignInScreenRoute
+import com.neighbortoolshare.feature.catalog.InventoryRoute as InventoryScreenRoute
 import com.neighbortoolshare.feature.home.RoleHubRoute
 import com.neighbortoolshare.feature.profile.ProfileRoute as ProfileScreenRoute
 import com.neighbortoolshare.feature.profileselection.ProfileSelectionRoute as ProfileSelectionScreenRoute
@@ -75,6 +76,7 @@ fun NeighborToolShareNavHost(
                 onOpenProfile = { navController.navigate(ProfileRoute) },
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
+                onOpenInventory = null,
             )
         }
         composable<LenderHubRoute> {
@@ -85,6 +87,7 @@ fun NeighborToolShareNavHost(
                 onOpenProfile = { navController.navigate(ProfileRoute) },
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
+                onOpenInventory = { navController.navigate(InventoryRoute) },
             )
         }
         composable<AdminHubRoute> {
@@ -95,6 +98,7 @@ fun NeighborToolShareNavHost(
                 onOpenProfile = { navController.navigate(ProfileRoute) },
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
+                onOpenInventory = null,
             )
         }
         composable<NeighborhoodHubRoute> {
@@ -105,6 +109,7 @@ fun NeighborToolShareNavHost(
                 onOpenProfile = { navController.navigate(ProfileRoute) },
                 onOpenAddress = { navController.navigate(AddressRoute) },
                 onOpenVerification = { navController.navigate(VerificationRoute) },
+                onOpenInventory = null,
             )
         }
         composable<SignInRoute> {
@@ -146,6 +151,9 @@ fun NeighborToolShareNavHost(
                 onBack = { navController.popBackStack() },
                 onSignIn = ::openSignIn,
             )
+        }
+        composable<InventoryRoute> {
+            InventoryScreenRoute(onBack = { navController.popBackStack() })
         }
     }
 }
