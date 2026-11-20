@@ -109,4 +109,12 @@
     <string name="search_empty_title">Aucun outil correspondant</string>
     <string name="search_empty_supporting">Essayez un autre mot-clé ou effacez les filtres.</string>
     <string name="search_idle_supporting">Recherchez perceuses, échelles et plus dans votre quartier.</string>
+    <string name="item_detail_title">Détails de l’outil</string>
+    <string name="item_detail_loading">Chargement des détails de l’outil</string>
+    <string name="item_detail_category">Catégorie : %1$s</string>
+    <string name="item_detail_neighborhood">Quartier : %1$s</string>
+    <string name="item_detail_daily_price">Prix journalier</string>
+    <string name="item_detail_deposit">Caution</string>
+    <string name="item_detail_status">Statut : %1$s</string>
+    <string name="item_detail_request_booking">Demander une réservation</string>
 </resources>

@@ -109,4 +109,12 @@
     <string name="search_empty_title">No matching tools</string>
     <string name="search_empty_supporting">Try another keyword or clear filters.</string>
     <string name="search_idle_supporting">Search drills, ladders, and more in your neighborhood.</string>
+    <string name="item_detail_title">Tool details</string>
+    <string name="item_detail_loading">Loading tool details</string>
+    <string name="item_detail_category">Category: %1$s</string>
+    <string name="item_detail_neighborhood">Neighborhood: %1$s</string>
+    <string name="item_detail_daily_price">Daily price</string>
+    <string name="item_detail_deposit">Deposit hold</string>
+    <string name="item_detail_status">Status: %1$s</string>
+    <string name="item_detail_request_booking">Request booking</string>
 </resources>

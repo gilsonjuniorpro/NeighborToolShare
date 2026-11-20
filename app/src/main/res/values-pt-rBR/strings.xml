@@ -109,4 +109,12 @@
     <string name="search_empty_title">Nenhuma ferramenta correspondente</string>
     <string name="search_empty_supporting">Tente outra palavra-chave ou limpe os filtros.</string>
     <string name="search_idle_supporting">Busque furadeiras, escadas e mais no seu bairro.</string>
+    <string name="item_detail_title">Detalhes da ferramenta</string>
+    <string name="item_detail_loading">Carregando detalhes da ferramenta</string>
+    <string name="item_detail_category">Categoria: %1$s</string>
+    <string name="item_detail_neighborhood">Bairro: %1$s</string>
+    <string name="item_detail_daily_price">Preço diário</string>
+    <string name="item_detail_deposit">Depósito em garantia</string>
+    <string name="item_detail_status">Status: %1$s</string>
+    <string name="item_detail_request_booking">Solicitar reserva</string>
 </resources>
