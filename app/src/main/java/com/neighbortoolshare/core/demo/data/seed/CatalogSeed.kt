@@ -95,5 +95,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-tile-01",
+            title = "Manual tile cutter",
+            category = "other",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 1600,
+            depositMinor = 4500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
