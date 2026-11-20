@@ -41,4 +41,16 @@
     <string name="auth_otp_label">Código de 6 dígitos</string>
     <string name="auth_verify_otp">Verificar e continuar</string>
     <string name="auth_verifying_otp">Verificando código</string>
+    <string name="profile_open">Editar perfil</string>
+    <string name="profile_title">Seu perfil</string>
+    <string name="profile_loading">Carregando perfil</string>
+    <string name="profile_name_label">Nome de exibição</string>
+    <string name="profile_bio_label">Bio</string>
+    <string name="profile_language_label">Idioma preferido</string>
+    <string name="profile_radius_label">Raio de busca: %1$d km</string>
+    <string name="profile_verification">Verificação: %1$s</string>
+    <string name="profile_save">Salvar perfil</string>
+    <string name="profile_saved">Perfil salvo</string>
+    <string name="profile_sign_in_required_title">É preciso entrar</string>
+    <string name="profile_sign_in_required_supporting">Entre para editar seu perfil de vizinhança.</string>
 </resources>
