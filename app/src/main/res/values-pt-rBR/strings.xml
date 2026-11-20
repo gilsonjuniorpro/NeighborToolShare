@@ -125,4 +125,11 @@
     <string name="booking_request_success_title">Solicitação enviada</string>
     <string name="booking_request_success_supporting">Sua reserva está aguardando confirmação do locador.</string>
     <string name="booking_request_booking_id">Reserva %1$s</string>
+    <string name="borrower_bookings_open">Minhas reservas</string>
+    <string name="borrower_bookings_title">Minhas reservas</string>
+    <string name="borrower_bookings_loading">Carregando suas reservas</string>
+    <string name="borrower_bookings_empty_title">Nenhuma reserva ainda</string>
+    <string name="borrower_bookings_empty_supporting">Descubra uma ferramenta próxima e envie um pedido de aluguel.</string>
+    <string name="borrower_bookings_signed_out">Entre para ver suas reservas.</string>
+    <string name="borrower_bookings_row">%1$s · %2$s</string>
 </resources>
