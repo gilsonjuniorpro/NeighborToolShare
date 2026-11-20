@@ -7,9 +7,12 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.neighbortoolshare.R
 import com.neighbortoolshare.core.demo.domain.DemoProfile
 import com.neighbortoolshare.core.ui.PrimaryButton
@@ -18,11 +21,17 @@ import com.neighbortoolshare.core.ui.PrimaryButton
 fun RoleHubRoute(
     profile: DemoProfile,
     onSwitchProfile: () -> Unit,
+    onSignIn: () -> Unit,
     modifier: Modifier = Modifier,
+    viewModel: RoleHubViewModel = hiltViewModel(),
 ) {
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     RoleHubScreen(
         profile = profile,
+        signedInName = uiState.user?.displayName,
         onSwitchProfile = onSwitchProfile,
+        onSignIn = onSignIn,
+        onSignOut = viewModel::signOut,
         modifier = modifier,
     )
 }
@@ -30,7 +39,10 @@ fun RoleHubRoute(
 @Composable
 fun RoleHubScreen(
     profile: DemoProfile,
+    signedInName: String?,
     onSwitchProfile: () -> Unit,
+    onSignIn: () -> Unit,
+    onSignOut: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val title = when (profile) {
@@ -61,6 +73,27 @@ fun RoleHubScreen(
             text = supporting,
             style = MaterialTheme.typography.bodyLarge,
         )
+        if (signedInName != null) {
+            Text(
+                text = stringResource(R.string.auth_signed_in_as, signedInName),
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.secondary,
+            )
+            PrimaryButton(
+                text = stringResource(R.string.auth_sign_out),
+                onClick = onSignOut,
+            )
+        } else {
+            Text(
+                text = stringResource(R.string.auth_guest_mode),
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            PrimaryButton(
+                text = stringResource(R.string.auth_sign_in_cta),
+                onClick = onSignIn,
+            )
+        }
         PrimaryButton(
             text = stringResource(R.string.action_switch_demo_profile),
             onClick = onSwitchProfile,

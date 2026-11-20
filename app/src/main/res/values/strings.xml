@@ -25,4 +25,20 @@
     <string name="hub_admin_supporting">Coming next: dispute queue, evidence review, and deposit decisions.</string>
     <string name="hub_neighborhood_title">Neighborhood / trust</string>
     <string name="hub_neighborhood_supporting">Coming next: verification status, reputation bands, and building groups.</string>
+    <string name="action_back">Back</string>
+    <string name="auth_sign_in_cta">Sign in</string>
+    <string name="auth_sign_out">Sign out</string>
+    <string name="auth_guest_mode">Browsing as guest. Sign in to unlock verified actions.</string>
+    <string name="auth_signed_in_as">Signed in as %1$s</string>
+    <string name="auth_sign_in_title">Sign in</string>
+    <string name="auth_sign_in_supporting">Use a demo email or phone. Try ava@neighbor.demo or marcus@neighbor.demo.</string>
+    <string name="auth_identifier_label">Email or phone</string>
+    <string name="auth_send_otp">Send code</string>
+    <string name="auth_sending_otp">Sending sign-in code</string>
+    <string name="auth_otp_title">Enter code</string>
+    <string name="auth_otp_supporting">We sent a demo code to %1$s.</string>
+    <string name="auth_otp_demo_hint">Demo code: %1$s</string>
+    <string name="auth_otp_label">6-digit code</string>
+    <string name="auth_verify_otp">Verify and continue</string>
+    <string name="auth_verifying_otp">Verifying code</string>
 </resources>

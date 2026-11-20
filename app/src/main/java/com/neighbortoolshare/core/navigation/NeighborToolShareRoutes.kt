@@ -19,6 +19,16 @@ data object AdminHubRoute
 @Serializable
 data object NeighborhoodHubRoute
 
+@Serializable
+data object SignInRoute
+
+@Serializable
+data class OtpRoute(
+    val challengeId: String,
+    val maskedDestination: String,
+    val demoCodeHint: String,
+)
+
 fun NavController.navigateToProfileHub(profile: DemoProfile) {
     val route = when (profile) {
         DemoProfile.BORROWER -> BorrowerHubRoute

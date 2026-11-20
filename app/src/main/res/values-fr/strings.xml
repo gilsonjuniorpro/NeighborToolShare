@@ -25,4 +25,20 @@
     <string name="hub_admin_supporting">À venir : file de litiges, revue des preuves et décisions de dépôt.</string>
     <string name="hub_neighborhood_title">Quartier / confiance</string>
     <string name="hub_neighborhood_supporting">À venir : statut de vérification, bandes de réputation et groupes d\'immeuble.</string>
+    <string name="action_back">Retour</string>
+    <string name="auth_sign_in_cta">Se connecter</string>
+    <string name="auth_sign_out">Se déconnecter</string>
+    <string name="auth_guest_mode">Navigation en invité. Connectez-vous pour débloquer les actions vérifiées.</string>
+    <string name="auth_signed_in_as">Connecté en tant que %1$s</string>
+    <string name="auth_sign_in_title">Connexion</string>
+    <string name="auth_sign_in_supporting">Utilisez un e-mail ou téléphone de démo. Essayez ava@neighbor.demo ou marcus@neighbor.demo.</string>
+    <string name="auth_identifier_label">E-mail ou téléphone</string>
+    <string name="auth_send_otp">Envoyer le code</string>
+    <string name="auth_sending_otp">Envoi du code</string>
+    <string name="auth_otp_title">Saisir le code</string>
+    <string name="auth_otp_supporting">Nous avons envoyé un code de démo à %1$s.</string>
+    <string name="auth_otp_demo_hint">Code de démo : %1$s</string>
+    <string name="auth_otp_label">Code à 6 chiffres</string>
+    <string name="auth_verify_otp">Vérifier et continuer</string>
+    <string name="auth_verifying_otp">Vérification du code</string>
 </resources>
