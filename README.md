@@ -4,7 +4,7 @@
 
 Application ID: `com.neighbortoolshare`
 
-> **Phase 1 (today):** fully offline demo for live presentation.  
+> **Phase 1 (today):** fully offline demo for live presentation — **demo-ready**.  
 > **Phase 2 (later):** swap mock repositories for a real API without rewriting the UI loop.
 
 ---
