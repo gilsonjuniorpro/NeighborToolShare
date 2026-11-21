@@ -165,5 +165,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-nail-01",
+            title = "Pneumatic nail gun",
+            category = "other",
+            neighborhoodLabel = "River Bend",
+            dailyPriceMinor = 2900,
+            depositMinor = 9500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
