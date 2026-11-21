@@ -285,5 +285,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-clamp-01",
+            title = "Bar clamp set",
+            category = "other",
+            neighborhoodLabel = "Maple Court",
+            dailyPriceMinor = 1100,
+            depositMinor = 2800,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
