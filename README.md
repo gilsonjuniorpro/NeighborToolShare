@@ -24,48 +24,49 @@ Money is stored in **minor units** (default currency `USD` in seed data) with a 
 
 ## Screenshots
 
-Captured on a Pixel 9 Pro XL emulator (`docs/screenshots/`).  
+Captured on a Pixel 9 Pro XL emulator (`docs/screenshots/`, 1344×2992).  
+All shots render at the same width in 3-column tables.  
 Regenerate with `python3 docs/capture_screenshots.py` (debug build installed on a running emulator/device).
 
 ### Shared
 
 | Profile selection | Sign in | OTP |
-| --- | --- | --- |
-| ![Profile selection](docs/screenshots/01-profile-selection.png) | ![Sign in](docs/screenshots/03-sign-in.png) | ![OTP](docs/screenshots/04-otp.png) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-profile-selection.png" width="180" alt="Profile selection" /> | <img src="docs/screenshots/03-sign-in.png" width="180" alt="Sign in" /> | <img src="docs/screenshots/04-otp.png" width="180" alt="OTP" /> |
 
 ### Borrower
 
 | Borrower hub | Profile | Address |
-| --- | --- | --- |
-| ![Borrower hub](docs/screenshots/05-borrower-hub-signed-in.png) | ![Profile](docs/screenshots/06-profile.png) | ![Address](docs/screenshots/07-address.png) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/05-borrower-hub-signed-in.png" width="180" alt="Borrower hub" /> | <img src="docs/screenshots/06-profile.png" width="180" alt="Profile" /> | <img src="docs/screenshots/07-address.png" width="180" alt="Address" /> |
 
 | Verification | Discovery | Search results |
-| --- | --- | --- |
-| ![Verification](docs/screenshots/08-verification.png) | ![Discovery](docs/screenshots/09-discovery.png) | ![Search results](docs/screenshots/10-search-results.png) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/08-verification.png" width="180" alt="Verification" /> | <img src="docs/screenshots/09-discovery.png" width="180" alt="Discovery" /> | <img src="docs/screenshots/10-search-results.png" width="180" alt="Search results" /> |
 
 | Item detail | Booking request | Map / list |
-| --- | --- | --- |
-| ![Item detail](docs/screenshots/11-item-detail.png) | ![Booking request](docs/screenshots/12-booking-request.png) | ![Map list](docs/screenshots/13-map-list.png) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/11-item-detail.png" width="180" alt="Item detail" /> | <img src="docs/screenshots/12-booking-request.png" width="180" alt="Booking request" /> | <img src="docs/screenshots/13-map-list.png" width="180" alt="Map list" /> |
 
-| My bookings |
-| --- |
-| ![Borrower bookings](docs/screenshots/14-borrower-bookings.png) |
+| My bookings | | |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/14-borrower-bookings.png" width="180" alt="Borrower bookings" /> | | |
 
 ### Lender
 
 | Lender hub | Inventory | Item editor |
-| --- | --- | --- |
-| ![Lender hub](docs/screenshots/15-lender-hub-signed-in.png) | ![Inventory](docs/screenshots/16-lender-inventory.png) | ![Item editor](docs/screenshots/17-item-editor.png) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/15-lender-hub-signed-in.png" width="180" alt="Lender hub" /> | <img src="docs/screenshots/16-lender-inventory.png" width="180" alt="Inventory" /> | <img src="docs/screenshots/17-item-editor.png" width="180" alt="Item editor" /> |
 
-| Incoming bookings |
-| --- |
-| ![Incoming bookings](docs/screenshots/18-incoming-bookings.png) |
+| Incoming bookings | | |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/18-incoming-bookings.png" width="180" alt="Incoming bookings" /> | | |
 
 ### Admin & neighborhood
 
-| Admin hub | Neighborhood hub |
-| --- | --- |
-| ![Admin hub](docs/screenshots/19-admin-hub.png) | ![Neighborhood hub](docs/screenshots/20-neighborhood-hub.png) |
+| Admin hub | Neighborhood hub | |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/19-admin-hub.png" width="180" alt="Admin hub" /> | <img src="docs/screenshots/20-neighborhood-hub.png" width="180" alt="Neighborhood hub" /> | |
 
 ---
 
