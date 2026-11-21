@@ -124,3 +124,12 @@ polish, and remaining catalog UX until 150 PRs after #106 (~#256).
 
 ## Batch J — Quality & docs (#257–#256+)
 Continue with instrumented tests per screen, string completeness checks, README final pass, and Phase 14 polish until 150 PRs after #106 are merged and the live demo loop is complete.
+
+## Completion checkpoint
+
+The offline demo loop is complete for presentation: profiles → OTP → discovery/booking →
+checklists → escrow (release/retain) → disputes/admin → reputation → wallet → chat →
+notifications → neighborhood groups → demo ops knobs → search category filters → expanded seed.
+
+Remaining slices in this plan are optional polish; continue until 150 PRs after #106 (~#256)
+with quality/docs/tests as needed.
