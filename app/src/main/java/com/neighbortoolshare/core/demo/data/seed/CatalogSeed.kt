@@ -255,5 +255,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-sleep-01",
+            title = "0F sleeping bag",
+            category = "camping",
+            neighborhoodLabel = "Hillside Trail",
+            dailyPriceMinor = 1500,
+            depositMinor = 3500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
