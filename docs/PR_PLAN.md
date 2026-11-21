@@ -133,3 +133,9 @@ notifications → neighborhood groups → demo ops knobs → search category fil
 
 Remaining slices in this plan are optional polish; continue until 150 PRs after #106 (~#256)
 with quality/docs/tests as needed.
+
+
+## 150 PRs after #106 — complete
+
+Target ~#256 reached. Neighbor Tool Share Phase 1 offline demo is presentation-ready.
+Branches were retained after merge throughout.
