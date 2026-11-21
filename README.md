@@ -105,6 +105,8 @@ reputation bands, checklists, wallet/chat/notification mocks, and demo scenario 
 
 Locale parity: `python3 docs/check_string_parity.py`
 
+See also [`docs/QUALITY.md`](docs/QUALITY.md).
+
 ---
 
 ## Architecture (high level)
