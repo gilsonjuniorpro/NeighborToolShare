@@ -252,4 +252,6 @@
     <string name="category_other">Otro</string>
     <string name="lender_owner_detail_title">Controles del dueño</string>
     <string name="lender_owner_detail_status">Estado: %1$s</string>
+    <string name="search_category_label">Categoría</string>
+    <string name="search_category_any">Cualquier categoría</string>
 </resources>

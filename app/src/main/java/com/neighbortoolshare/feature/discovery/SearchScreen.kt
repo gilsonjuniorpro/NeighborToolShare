@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -20,7 +21,9 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.neighbortoolshare.R
+import com.neighbortoolshare.core.catalog.domain.ItemCategory
 import com.neighbortoolshare.core.catalog.domain.ToolItemSummary
+import com.neighbortoolshare.feature.catalog.labelRes
 import com.neighbortoolshare.core.money.Money
 import com.neighbortoolshare.core.ui.EmptyContent
 import com.neighbortoolshare.core.ui.ErrorContent
@@ -36,10 +39,13 @@ fun SearchRoute(
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val query by viewModel.query.collectAsStateWithLifecycle()
+    val category by viewModel.category.collectAsStateWithLifecycle()
     SearchScreen(
         query = query,
+        category = category,
         uiState = uiState,
         onQueryChange = viewModel::onQueryChange,
+        onCategoryChange = viewModel::onCategoryChange,
         onSearch = viewModel::search,
         onOpenItem = onOpenItem,
         onBack = onBack,
@@ -50,8 +56,10 @@ fun SearchRoute(
 @Composable
 fun SearchScreen(
     query: String,
+    category: ItemCategory? = null,
     uiState: SearchUiState,
     onQueryChange: (String) -> Unit,
+    onCategoryChange: (ItemCategory?) -> Unit = {},
     onSearch: () -> Unit,
     onOpenItem: (String) -> Unit,
     onBack: () -> Unit,
@@ -77,6 +85,19 @@ fun SearchScreen(
             label = { Text(stringResource(R.string.search_query_label)) },
             singleLine = true,
         )
+        Text(text = stringResource(R.string.search_category_label))
+        FilterChip(
+            selected = category == null,
+            onClick = { onCategoryChange(null) },
+            label = { Text(stringResource(R.string.search_category_any)) },
+        )
+        ItemCategory.entries.forEach { option ->
+            FilterChip(
+                selected = category == option,
+                onClick = { onCategoryChange(option) },
+                label = { Text(stringResource(option.labelRes())) },
+            )
+        }
         PrimaryButton(text = stringResource(R.string.search_action), onClick = onSearch)
         when (uiState) {
             SearchUiState.Idle -> Text(
