@@ -185,5 +185,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-fan-01",
+            title = "Industrial shop fan",
+            category = "other",
+            neighborhoodLabel = "Oak Street",
+            dailyPriceMinor = 1300,
+            depositMinor = 3000,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
