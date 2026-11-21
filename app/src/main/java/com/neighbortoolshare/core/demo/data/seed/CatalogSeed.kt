@@ -305,5 +305,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-orbit-01",
+            title = "Random orbit sander",
+            category = "other",
+            neighborhoodLabel = "Greenwood Ave",
+            dailyPriceMinor = 1600,
+            depositMinor = 4200,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
