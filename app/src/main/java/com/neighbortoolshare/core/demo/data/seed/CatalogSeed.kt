@@ -315,5 +315,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-light-01",
+            title = "LED work light",
+            category = "other",
+            neighborhoodLabel = "Hillside Trail",
+            dailyPriceMinor = 900,
+            depositMinor = 2200,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
