@@ -275,5 +275,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-caulk-01",
+            title = "Heavy duty caulk gun",
+            category = "other",
+            neighborhoodLabel = "Oak Street",
+            dailyPriceMinor = 500,
+            depositMinor = 1200,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
