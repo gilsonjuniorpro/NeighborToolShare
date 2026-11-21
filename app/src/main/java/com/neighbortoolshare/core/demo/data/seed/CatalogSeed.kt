@@ -295,5 +295,15 @@ object CatalogSeed {
             currencyCode = Money.DEFAULT_CURRENCY_CODE,
             status = "published",
         ),
+        ToolItemDto(
+            id = "tool-meter-01",
+            title = "True RMS multimeter",
+            category = "other",
+            neighborhoodLabel = "River Bend",
+            dailyPriceMinor = 1800,
+            depositMinor = 4500,
+            currencyCode = Money.DEFAULT_CURRENCY_CODE,
+            status = "published",
+        ),
     )
 }
