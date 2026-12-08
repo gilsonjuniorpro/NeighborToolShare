@@ -1,3 +1,5 @@
+Prerequisite: `./gradlew assembleDebug` and install the debug APK.
+
 # Live demo loop checklist
 
 Use this sequence on a debug build with restored demo data.
