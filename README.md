@@ -71,6 +71,13 @@ Regenerate with `python3 docs/capture_screenshots.py` (debug build installed on 
 
 ## How to run
 
+## How to present
+
+1. `./gradlew assembleDebug` and install on an API 34+ emulator.
+2. Follow [`docs/DEMO_LOOP.md`](docs/DEMO_LOOP.md).
+3. Use Demo scenarios under the admin hub to coach latency/failure paths.
+
+
 1. Open the project in Android Studio or Cursor.
 2. Sync Gradle.
 3. Run the `app` configuration on an API 34+ emulator or device.
